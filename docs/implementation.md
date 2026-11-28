@@ -10,7 +10,7 @@ The static report contract, financial validation, production dataset, build, bro
 | --- | --- |
 | `npm run validate` | Validate report files and the active watchlist |
 | `npm test` | Run pipeline and financial-rule tests with Node's test runner |
-| `npm run build` | Write the self-contained `dist/index.html` artifact |
+| `npm run build` | Write the hosted catalog, company JSON files and self-contained `dist/offline.html` |
 | `npm run preview` | Serve only the generated page on loopback port 4173 |
 | `.github/workflows/pages.yml` | Validate, test, build, and deploy the generated website from this repository |
 | `schema/earnings-report.schema.json` | Report JSON Schema 2020-12 contract |
@@ -43,7 +43,7 @@ OpenClaw performs collection and model inference before the website is built. Th
 - Include the CSS and JavaScript required for rendering and interaction in the output.
 - Render charts with embedded SVG or bundled local code.
 - Implement search, company selection, period selection, latest-analysis resolution, and evidence expansion locally.
-- Financial JSON, analysis, display scripts, styles and charts remain embedded. The user-authorized shared anonymous analytics module is the sole optional network exception on the production domain.
+- The hosted catalog includes the watchlist and latest period labels. Company selection or a report deep link loads that company's static JSON from the same origin. The browser reuses loaded data when switching tabs, switching languages or returning to a company during the visit. The offline edition embeds the complete archive.
 - Permit explicit user navigation to original source links.
 - Preserve functionality when the HTML is opened directly from disk without a network connection.
 

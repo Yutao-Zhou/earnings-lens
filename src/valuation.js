@@ -1,5 +1,5 @@
 function valuationView(report) {
-  const model = dataset.valuations?.[`${report.report_id}@${report.revision}`];
+  const model = activeCompanyData()?.valuations?.[`${report.report_id}@${report.revision}`];
   if (!model) return el('section', { class: 'valuation' },
     el('h2', {}, tx('Fair value scenarios', '合理估值情景')),
     el('p', {}, tx('A valuation has not been published for this report.', '本期报告暂未发布估值。')));

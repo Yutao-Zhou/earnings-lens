@@ -6,7 +6,32 @@ const tabs=[['overview','研究总览'],['metrics','财务数据'],['valuation',
 const kindLabels={fact:'已披露事实',management_expectation:'管理层预期',inference:'分析推断',risk:'关注风险'};
 const coverageLabels={earnings_release:'业绩公告',regulatory_filing:'正式申报文件',transcript:'电话会材料',cfo_commentary:'CFO 业绩解读',supplemental_financials:'补充财务数据'};
 const coverageStates={available:'已取得',pending:'待补充',unavailable:'未取得',not_applicable:'不适用'};
-const state={company:dataset.companies[0]?.id,report:null,revision:null,tab:'overview',evidence:null,metric:'revenue'};
+const offlineEdition = Array.isArray(dataset.reports);
+const state={company:null,report:null,revision:null,tab:'overview',evidence:null,metric:'revenue'};
+const companyCache = new Map();
+const loadingCompanies = new Set();
+const failedCompanies = new Set();
+
+function activeCompanyData() {
+  return offlineEdition ? dataset : companyCache.get(state.company);
+}
+
+async function loadCompany(company) {
+  if (loadingCompanies.has(company.id)) return;
+  loadingCompanies.add(company.id);
+  try {
+    const response = await fetch(company.data_path, { credentials:'omit', signal: AbortSignal.timeout(15000) });
+    if (!response.ok) throw new Error(`Report data HTTP ${response.status}`);
+    const data = await response.json();
+    if (data.company_id !== company.id || !Array.isArray(data.reports)) throw new Error('Unexpected company report data');
+    companyCache.set(company.id, data);
+  } catch {
+    failedCompanies.add(company.id);
+  } finally {
+    loadingCompanies.delete(company.id);
+  }
+  if (state.company === company.id) render();
+}
 
 function el(tag,attributes={},...children){
   const node=document.createElement(tag);
@@ -46,9 +71,10 @@ function evidenceButtons(ids,report){
 }
 function sectionHeading(title,label){return el('div',{class:'section-title'},el('h2',{},title),label?el('span',{class:'section-label'},label):null);}
 function selectedReport(){
-  const periods=periodsFor(dataset.reports,state.company);
+  const reports = activeCompanyData()?.reports ?? [];
+  const periods=periodsFor(reports,state.company);
   if(!periods.some(report=>report.report_id===state.report)){state.report=periods[0]?.report_id??null;state.revision=null;}
-  const revisions=revisionsFor(dataset.reports,state.report);
+  const revisions=revisionsFor(reports,state.report);
   const selected=revisions[0];
   state.revision=selected?.revision??null;
   if(selected&&!selected.evidence.some(item=>item.id===state.evidence))state.evidence=selected.evidence[0]?.id??null;
@@ -62,7 +88,8 @@ function persist(){
 }
 function readHash(){
   const params=new URLSearchParams(location.hash.slice(1));
-  if(dataset.companies.some(company=>company.id===params.get('company')))state.company=params.get('company');
+  const company = dataset.companies.find(item => item.id === params.get('company'));
+  state.company = company?.id ?? (offlineEdition ? dataset.companies[0]?.id : null);
   state.report=params.get('report');
   state.tab=tabs.some(([id])=>id===params.get('tab'))?params.get('tab'):'overview';
 }
@@ -71,13 +98,13 @@ function renderCompanies(){
   const matches=dataset.companies.filter(company=>`${company.name} ${company.ticker}`.toLocaleLowerCase().includes(term));
   document.getElementById('company-count').textContent=`${matches.length} / ${dataset.companies.length}`;
   companies.replaceChildren(...matches.map(company=>{
-    const latest=periodsFor(dataset.reports,company.id)[0];
-    return el('button',{type:'button',class:'company-button','aria-current':state.company===company.id,'data-company':company.id,onclick:()=>{state.company=company.id;state.report=null;state.revision=null;state.evidence=null;render();persist();}},el('span',{},company.name),el('small',{},company.ticker,el('span',{},latest?periodLabel(latest):'暂无报告')));
+    const period=company.latest_period ?? (offlineEdition ? periodsFor(dataset.reports,company.id)[0]?.period : null);
+    return el('button',{type:'button',class:'company-button','aria-current':state.company===company.id,'data-company':company.id,onclick:()=>{state.company=company.id;state.report=null;state.revision=null;state.evidence=null;render();persist();}},el('span',{},company.name),el('small',{},company.ticker,el('span',{},period?periodLabel({period}):'暂无报告')));
   }));
   if(!matches.length)companies.append(el('p',{class:'rail-caption',role:'status'},'没有匹配的公司'));
 }
 function renderHeader(report){
-  const periods=periodsFor(dataset.reports,state.company);
+  const periods=periodsFor(activeCompanyData().reports,state.company);
   const periodSelect=el('select',{id:'period-select','aria-label':'选择财季',onChange:event=>{state.report=event.target.value;state.revision=null;state.evidence=null;render();persist();document.getElementById('period-select').focus();}},periods.map(item=>el('option',{value:item.report_id},periodLabel(item))));
   periodSelect.value=report.report_id;
   return el('div',{class:'report-heading'},
@@ -111,7 +138,7 @@ function svgNode(tag,attributes={},content){
   return node;
 }
 function historyView(report){
-  const history=historyFor(dataset.reports,report);
+  const history=historyFor(activeCompanyData().reports,report);
   const keys=report.metrics.map(metric=>metric.key);
   if(!keys.includes(state.metric))state.metric=keys[0];
   const metric=report.metrics.find(item=>item.key===state.metric);
@@ -173,11 +200,26 @@ function rightRail(report){
 }
 function render(){
   renderChrome();
-  const report=selectedReport();
   renderCompanies();
+  const company = dataset.companies.find(item => item.id === state.company);
+  if (company?.data_path && !activeCompanyData()) {
+    window.earningsAnalytics?.selection(null);
+    const failed = failedCompanies.has(company.id);
+    workspace.replaceChildren(el('section', { class:'empty-state' }, el('h1', {}, company.name),
+      el('p', { role:'status' }, failed ? tx('Could not load this company’s reports.', '暂时无法加载这家公司的财报。') : tx('Loading reports…', '正在加载财报…')),
+      failed ? el('button', { type:'button', class:'source-button', onclick:() => { failedCompanies.delete(company.id); render(); } }, tx('Retry', '重试')) : null));
+    if (!failed) void loadCompany(company);
+    return;
+  }
+  if (!company) {
+    window.earningsAnalytics?.selection(null);
+    workspace.replaceChildren(el('section', { class:'empty-state' }, el('h1', {}, tx('Earnings archive', '财报档案')),
+      el('p', {}, tx('Choose a company from the watchlist to view its analysis.', '从关注列表选择一家公司查看财报分析。'))));
+    return;
+  }
+  const report=selectedReport();
   if(!report){
     window.earningsAnalytics?.selection(null);
-    const company=dataset.companies.find(item=>item.id===state.company);
     workspace.replaceChildren(el('section',{class:'empty-state'},el('p',{class:'eyebrow'},'RESEARCH ARCHIVE'),el('h1',{},company?.name??'财报档案'),el('p',{},'暂无已验证的财报分析。生成并通过校验的报告会在下次页面更新时出现在这里。')));
     return;
   }
@@ -195,6 +237,7 @@ function render(){
 }
 search.addEventListener('input',renderCompanies);
 window.addEventListener('hashchange',()=>{
+  if (location.hash === '#workspace') return;
   const before=JSON.stringify([state.company,state.report,state.revision,state.tab]);
   readHash();
   if(before!==JSON.stringify([state.company,state.report,state.revision,state.tab]))render();

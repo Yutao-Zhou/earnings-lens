@@ -35,7 +35,7 @@ jobs:
         run: npm run validate
       - name: Run tests
         run: npm test
-      - name: Build self-contained website
+      - name: Build static website
         run: npm run build
       - name: Configure Pages
         if: github.event_name != 'pull_request'

@@ -7,6 +7,7 @@ import { validateReport, validateDataset } from '../lib/validation.mjs';
 import { historyFor } from '../lib/catalog.mjs';
 import { renderSite, serializeJson } from '../lib/render.mjs';
 import { build } from '../scripts/build.mjs';
+import { JSDOM } from 'jsdom';
 
 const fixtureRoot=path.join(projectRoot,'test/fixtures/demo');
 const dataset=await loadDataset(fixtureRoot);
@@ -69,17 +70,30 @@ test('embedded source text cannot terminate script containers',()=>{
   assert.equal((html.match(/<\/script>/g)??[]).length,3);
   assert.ok(!html.includes(payload.quote));
 });
-test('build is deterministic, self-contained, and does not replace a good artifact after validation fails',async()=>{
+test('build emits a lightweight catalog, company files and a complete offline edition',async()=>{
   const runtime=path.join(projectRoot,'.runtime');await mkdir(runtime,{recursive:true});
   const temp=await mkdtemp(path.join(runtime,'pipeline-'));
   try{
     const output=path.join(temp,'index.html');
     const first=await build({dataRoot:fixtureRoot,output});const second=await build({dataRoot:fixtureRoot,output});assert.equal(first.sha256,second.sha256);
     const html=await readFile(output,'utf8');
-    assert.match(html,/connect-src https:\/\/gateway\.umami\.is;/);
-    assert.ok(!/<script[^>]+src=|<link[^>]+rel="stylesheet"|\bfetch\s*\(|XMLHttpRequest|WebSocket|https?:\/\/fonts\./i.test(html));
-    const embedded=html.match(/<script type="application\/json" id="earnings-data">([\s\S]*?)<\/script>/)[1];
-    assert.equal(JSON.parse(embedded).reports.length,6);
+    const catalog = html => JSON.parse(html.match(/<script type="application\/json" id="earnings-data">([\s\S]*?)<\/script>/)[1]);
+    const manifest = catalog(html);
+    assert.match(html,/connect-src 'self' https:\/\/gateway\.umami\.is;/);
+    assert.equal(manifest.reports, undefined);
+    assert.equal(manifest.translations, undefined);
+    assert.equal(manifest.valuations, undefined);
+    const offline = await readFile(path.join(temp, 'offline.html'), 'utf8');
+    assert.deepEqual(catalog(offline).reports, dataset.reports);
+    assert.match(offline,/connect-src https:\/\/gateway\.umami\.is;/);
+    const populated = manifest.companies.filter(company => company.data_path);
+    assert.equal(populated.length, 2);
+    for (const company of populated) {
+      const file = path.join(temp, company.data_path.split('?')[0]);
+      const bundle = JSON.parse(await readFile(file, 'utf8'));
+      assert.equal(bundle.company_id, company.id);
+      assert.deepEqual(bundle.reports, dataset.reports.filter(report => report.company.id === company.id));
+    }
     const badRoot=path.join(temp,'invalid');await mkdir(path.join(badRoot,'config'),{recursive:true});await mkdir(path.join(badRoot,'data/reports'),{recursive:true});
     await writeFile(path.join(badRoot,'config/watchlist.json'),JSON.stringify({schema_version:'1.0',companies:dataset.companies}));
     const bad=clone();bad.metrics[0].comparisons[0].change_pct=777;
@@ -90,5 +104,57 @@ test('build is deterministic, self-contained, and does not replace a good artifa
     const relative=path.relative(path.resolve(runtime),path.resolve(temp));
     if(!relative||relative.startsWith('..')||path.isAbsolute(relative))throw new Error('Refusing to remove a path outside the test workspace');
     await rm(temp,{recursive:true,force:true});
+  }
+});
+
+test('company selection loads just the requested bundle, handles a failure and reuses a successful load', async () => {
+  const runtime = path.join(projectRoot, '.runtime');
+  await mkdir(runtime, { recursive:true });
+  const temp = await mkdtemp(path.join(runtime, 'lazy-'));
+  let dom;
+  try {
+    const output = path.join(temp, 'index.html');
+    await build({ dataRoot:fixtureRoot, output });
+    const html = await readFile(output, 'utf8');
+    const pending = [];
+    const open = hash => new JSDOM(html, { url:`https://example.test/earnings-lens/${hash}`, runScripts:'dangerously',
+      beforeParse(window) { window.fetch = url => new Promise(resolve => pending.push({ url, resolve })); } });
+    async function answer(request) {
+      const bundle = await readFile(path.join(temp, request.url.split('?')[0]), 'utf8');
+      request.resolve(new Response(bundle));
+      await new Promise(resolve => setImmediate(resolve));
+    }
+    dom = open('');
+    const document = dom.window.document;
+    const [first, second] = dataset.companies.filter(company => dataset.reports.some(report => report.company.id === company.id));
+    const click = company => document.querySelector(`[data-company="${company.id}"]`).click();
+    assert.equal(pending.length, 0);
+    click(first);
+    click(second);
+    assert.deepEqual(pending.map(request => request.url.split('?')[0]), [`./report-data/${first.id}.json`, `./report-data/${second.id}.json`]);
+    await answer(pending[0]);
+    assert.equal(document.querySelector('.summary-text'), null);
+    assert.equal(document.querySelector('#workspace h1').textContent, second.name);
+    pending[1].resolve(new Response(null, { status:503 }));
+    await new Promise(resolve => setImmediate(resolve));
+    assert.match(document.querySelector('#workspace [role=status]').textContent, /Could not load/);
+    document.querySelector('#workspace button').click();
+    await answer(pending[2]);
+    assert.ok(document.querySelector('.summary-text'));
+    click(first);
+    document.querySelector('#tab-history').click();
+    assert.ok(document.querySelector('.history-chart'));
+    assert.equal(pending.length, 3);
+    const report = dataset.reports.find(item => item.company.id === second.id);
+    const deep = open(`#company=${second.id}&report=${report.report_id}&tab=sources`);
+    try {
+      assert.equal(pending.length, 4);
+      await answer(pending[3]);
+      assert.equal(deep.window.document.querySelector('#period-select').value, report.report_id);
+      assert.ok(deep.window.document.querySelector('.source-library'));
+    } finally { deep.window.close(); }
+  } finally {
+    dom?.window.close();
+    await rm(temp, { recursive:true, force:true });
   }
 });

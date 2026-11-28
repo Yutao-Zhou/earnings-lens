@@ -12,7 +12,7 @@ document.addEventListener('visibilitychange',()=>{if(document.visibilityState===
 
 function localizedReport(report){
   if(language==='zh'||!report)return report;
-  const edition=dataset.translations?.[`${report.report_id}@${report.revision}`]?.en;
+  const edition=activeCompanyData()?.translations?.[`${report.report_id}@${report.revision}`]?.en;
   if(!edition)return report;
   return{...report,summary:{...report.summary,text:edition.summary},findings:report.findings.map((item,i)=>({...item,text:edition.findings[i]})),segments:report.segments.map((item,i)=>({...item,...edition.segments[i]})),guidance:report.guidance.map((item,i)=>({...item,label:edition.guidance[i]})),follow_ups:report.follow_ups.map((item,i)=>({...item,...edition.follow_ups[i]})),limitations:edition.limitations,metrics:report.metrics.map(item=>({...item,...edition.metrics.find(value=>value.key===item.key)}))};
 }
