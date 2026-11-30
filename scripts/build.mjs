@@ -1,4 +1,4 @@
-import { readFile, mkdir, writeFile, rename, rm } from 'node:fs/promises';
+import { readFile, mkdir, writeFile, rename, rm, cp } from 'node:fs/promises';
 import path from 'node:path';
 import { createHash } from 'node:crypto';
 import { pathToFileURL } from 'node:url';
@@ -38,6 +38,16 @@ export async function build({ root = projectRoot, dataRoot = root, output = path
   const { schema_version, mode, as_of, announcements, requests } = data;
   const html = renderSite({ schema_version, mode, as_of, announcements, requests, companies }, css, javascript, { offline: false });
   await writeOutput(path.join(directory, 'offline.html'), renderSite(data, css, javascript));
+  const noticeFolder = path.join(directory, 'site-notices');
+  await cp(path.join(root, 'config/site-notices'), noticeFolder, { recursive: true });
+  const historyFile = path.join(noticeFolder, 'updates.json');
+  const history = JSON.parse(await readFile(historyFile, 'utf8'));
+  const archive = announcements.map(({ id, date, en, zh }) => ({
+    id, date, category: 'feature', notify: false,
+    en: { title: en.title, summary: en.text },
+    zh: { title: zh.title, summary: zh.text },
+  }));
+  await writeOutput(historyFile, JSON.stringify({ ...history, entries: [...history.entries, ...archive] }, null, 2));
   await writeOutput(output, html);
   return {output,bytes:Buffer.byteLength(html),sha256:sha256(html),reports:data.reports.length};
 }
