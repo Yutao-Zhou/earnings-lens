@@ -14,6 +14,77 @@
         "title": "新增站点通知和功能更新记录",
         "summary": "打开「通知与更新」即可查看站点公告和功能变更。重要通知会显示在页面顶部。"
       }
+    },
+    {
+      "id": "2026-11-27-on-demand-company-reports",
+      "date": "2026-11-27",
+      "category": "feature",
+      "notify": false,
+      "zh": {
+        "title": "按公司加载财报",
+        "summary": "打开首页时先载入公司目录，选择公司后才下载该公司的财报。离线版继续包含完整档案。"
+      },
+      "en": {
+        "title": "Company reports load on demand",
+        "summary": "The homepage loads a lightweight company directory and fetches reports when a company is selected. The offline edition continues to bundle the full archive."
+      },
+      "sourceCommits": [
+        "b1a41153b85d148d7d47504b6cd9b7ed7b9352a9"
+      ]
+    },
+    {
+      "id": "2026-11-27-mobile-offline-download",
+      "date": "2026-11-27",
+      "category": "feature",
+      "notify": false,
+      "zh": {
+        "title": "手机端可下载离线档案",
+        "summary": "在手机上也能找到下载离线版的入口，把财报档案保存为单个 HTML 文件。"
+      },
+      "en": {
+        "title": "Offline archive download on mobile",
+        "summary": "The offline download link became visible on mobile, with the archive available as a single HTML file."
+      },
+      "sourceCommits": [
+        "680ac537c67d67b06e24740dfab6a20573d5a1d7"
+      ]
+    },
+    {
+      "id": "2026-11-19-research-privacy-consent",
+      "date": "2026-11-19",
+      "category": "feature",
+      "notify": false,
+      "zh": {
+        "title": "访问统计与选股申请同意流程",
+        "summary": "访问统计须经同意。选择股票覆盖申请时，可先查看信息用途，再决定是否继续提交。"
+      },
+      "en": {
+        "title": "Consent for analytics and coverage requests",
+        "summary": "Analytics became opt-in, and readers could review how request information is used before continuing to submit a stock suggestion."
+      },
+      "sourceCommits": [
+        "f6cee7d48ad6b28578d77386a6fd99ae8405e811"
+      ]
+    },
+    {
+      "id": "2026-11-17-live-earnings-research",
+      "date": "2026-11-17",
+      "category": "feature",
+      "notify": false,
+      "zh": {
+        "title": "首批真实财报分析上线",
+        "summary": "发布英伟达、微软和苹果的实际财季分析，可按公司和财季查看结果。"
+      },
+      "en": {
+        "title": "First live earnings analyses",
+        "summary": "Published real quarterly analyses for NVIDIA, Microsoft and Apple, available by company and fiscal period."
+      },
+      "sourceCommits": [
+        "5a51766811ceb3a24b550e34fe748cb19525e2fb",
+        "c4c3058ecc6ac42f7c7005663ada43c9a6da10be",
+        "bc1de47bd954223ec5b279a417d12b019ddcc252",
+        "e9cffe6369cf26d72a492c6a5dfb4033c9e8340e"
+      ]
     }
   ]
 }
