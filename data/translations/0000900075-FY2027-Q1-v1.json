@@ -1,0 +1,84 @@
+{
+  "report_id": "0000900075-FY2027-Q1",
+  "revision": 1,
+  "en": {
+    "summary": "Copart grew fiscal first-quarter revenue by 4.8%, while GAAP gross margin fell about five percentage points and calculated free cash flow declined 33.7%. ACV contributed $32 million between the October closing and quarter-end, more than half the increase in reported revenue.",
+    "findings": [
+      "Revenue came to $1.21B (YoY +4.84%). Revenue and its growth rate describe the scale of sales. Use the business disclosures below to assess mix and demand.",
+      "GAAP gross margin came to 41.45% (YoY -5.04 pp). GAAP operating income came to $364.42M (YoY -15.39%). Net income attributable to stockholders came to $326.99M (YoY -19.00%). GAAP diluted EPS came to $0.35 (YoY -14.63%). Gross margin, operating profit and EPS capture different layers of the income statement. Compare reported and adjusted metrics on their stated bases.",
+      "Operating cash flow came to $372.75M (YoY -30.36%). Cash capital purchases came to $89.48M (YoY -17.18%). Calculated free cash flow came to $283.27M (YoY -33.69%). Evaluate operating cash generation alongside cash investment. Treat unavailable standalone cash measures as disclosure gaps.",
+      "Copart completed the acquisition on October 16. ACV contributed $32 million through October 31, about 57% of the $55.9 million increase in reported revenue. A longer period of consolidation next quarter will affect the year-over-year comparison.",
+      "GAAP diluted EPS was $0.35. After excluding $17.3 million of acquisition and integration costs, company-adjusted diluted EPS was $0.37. Adjusted operating income still trailed prior-year GAAP operating income, making gross-margin recovery worth tracking.",
+      "Operating cash flow fell 30.4%, and lower capital purchases only partly cushioned the decline. The first half-month of ACV results gives limited visibility into margins and cash conversion for a full quarter of combined operations."
+    ],
+    "segments": [
+      {
+        "name": "ACV wholesale auctions",
+        "text": "ACV contributed $32 million of revenue through quarter-end, alongside $21 million of operating expenses and $12 million of general and administrative expenses. The next disclosure should provide a fuller view of revenue, integration costs and margins."
+      },
+      {
+        "name": "U.S. and international operations",
+        "text": "Reported U.S. revenue rose 2.6% to $977.0 million and international revenue rose 15.6% to $233.9 million. Compare geographic operating profit and ACV disclosures in the next period to assess the quality of growth."
+      }
+    ],
+    "follow_ups": [
+      {
+        "question": "Can gross margin recover?",
+        "update": "Compare service and vehicle-sales mix, processing costs and acquisition costs.",
+        "next_check": "Next official earnings disclosure or filing."
+      },
+      {
+        "question": "How does ACV contribute over a full quarter?",
+        "update": "Compare revenue, operating expenses and administrative expenses alongside separately disclosed integration costs.",
+        "next_check": "Next official earnings disclosure or filing."
+      },
+      {
+        "question": "How can operating cash flow recover?",
+        "update": "Use the 10-Q working-capital disclosures to check the drivers of lower operating cash flow.",
+        "next_check": "Next official earnings disclosure or filing."
+      }
+    ],
+    "guidance": [],
+    "limitations": [
+      "This edition is based on the earnings release. The 10-Q can add details on consolidation, expenses and working capital.",
+      "Financial values and guidance come from the verified reporting packet. Business commentary interprets the cited disclosures.",
+      "No pre-release consensus snapshot was preserved."
+    ],
+    "metrics": [
+      {
+        "key": "revenue",
+        "label": "Revenue"
+      },
+      {
+        "key": "gross_margin",
+        "label": "GAAP gross margin",
+        "definition": "GAAP gross profit divided by quarterly revenue."
+      },
+      {
+        "key": "diluted_eps",
+        "label": "GAAP diluted EPS"
+      },
+      {
+        "key": "net_income",
+        "label": "Net income attributable to stockholders"
+      },
+      {
+        "key": "operating_income",
+        "label": "GAAP operating income"
+      },
+      {
+        "key": "operating_cash_flow",
+        "label": "Operating cash flow"
+      },
+      {
+        "key": "cash_capex",
+        "label": "Cash capital purchases"
+      },
+      {
+        "key": "free_cash_flow",
+        "label": "Calculated free cash flow",
+        "definition": "Standalone quarterly operating cash flow less cash capital purchases."
+      }
+    ]
+  }
+}
