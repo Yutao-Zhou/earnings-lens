@@ -1,0 +1,85 @@
+{
+  "report_id": "0001341439-FY2027-Q1",
+  "revision": 3,
+  "en": {
+    "summary": "Oracle reported strong first-quarter fiscal 2027 results, with revenue and operating income rising significantly year-over-year. The company highlighted record cloud revenues and substantial operating cash flow, while free cash flow turned negative due to heavy capital investment.",
+    "findings": [
+      "Revenue came to $19.35B (YoY +29.61%). Revenue and its growth rate describe the scale of sales. Use the business disclosures below to assess mix and demand.",
+      "GAAP gross margin was unavailable. GAAP operating income came to $6.73B (YoY +57.31%). Net income attributable to stockholders came to $4.68B (YoY +59.86%). GAAP diluted EPS came to $1.56 (YoY +54.46%). Gross margin, operating profit and EPS capture different layers of the income statement. Compare reported and adjusted metrics on their stated bases.",
+      "Operating cash flow came to $23.1B (YoY +183.82%). Cash capital purchases came to $28.5B (YoY +235.20%). Calculated free cash flow came to -$5.4B. Evaluate operating cash generation alongside cash investment. Treat unavailable standalone cash measures as disclosure gaps.",
+      "Cloud infrastructure revenue growth was the primary operating driver, with IaaS revenues increasing triple digits. This segment's performance contributed significantly to the overall revenue expansion reported for the quarter.",
+      "The company faced a profitability tradeoff as operating expenses rose sharply, driven by higher infrastructure costs. Despite this, operating margin improved due to revenue growth, but free cash flow became negative due to capital expenditures.",
+      "A material risk involves significant future lease commitments for data centers, which are not yet on the balance sheet. These long-term obligations could impact future cash flows and financial flexibility."
+    ],
+    "segments": [
+      {
+        "name": "Cloud Infrastructure",
+        "text": "Cloud infrastructure revenue grew substantially, driven by strong demand for IaaS services. This segment's performance was a key contributor to the company's overall revenue growth in the quarter."
+      },
+      {
+        "name": "Cloud Applications",
+        "text": "Cloud applications revenue also increased, though at a slower pace compared to infrastructure. This segment continues to provide a stable revenue base for the company."
+      }
+    ],
+    "follow_ups": [
+      {
+        "question": "What specific factors are driving the triple-digit growth in cloud infrastructure revenue?",
+        "update": "Check the detailed breakdown of IaaS revenue drivers in the next quarterly report.",
+        "next_check": "Next official earnings disclosure or filing."
+      },
+      {
+        "question": "How will the company manage the impact of increased infrastructure costs on future margins?",
+        "update": "Review management's commentary on cost management strategies in upcoming earnings calls.",
+        "next_check": "Next official earnings disclosure or filing."
+      },
+      {
+        "question": "What is the timeline for the commencement of the new data center lease commitments?",
+        "update": "Examine the lease commitment details in the notes to the financial statements.",
+        "next_check": "Next official earnings disclosure or filing."
+      }
+    ],
+    "guidance": [],
+    "limitations": [
+      "Analysis uses the linked official materials. Source coverage and unreconciled or unavailable quarterly measures are shown separately.",
+      "Financial values and guidance come from the verified reporting packet. Business commentary interprets the cited disclosures.",
+      "No pre-release consensus snapshot was preserved."
+    ],
+    "metrics": [
+      {
+        "key": "revenue",
+        "label": "Revenue"
+      },
+      {
+        "key": "gross_margin",
+        "label": "GAAP gross margin",
+        "definition": "GAAP gross profit divided by quarterly revenue.",
+        "missing_reason": "A comparable standalone quarterly value has not been verified."
+      },
+      {
+        "key": "diluted_eps",
+        "label": "GAAP diluted EPS"
+      },
+      {
+        "key": "net_income",
+        "label": "Net income attributable to stockholders"
+      },
+      {
+        "key": "operating_income",
+        "label": "GAAP operating income"
+      },
+      {
+        "key": "operating_cash_flow",
+        "label": "Operating cash flow"
+      },
+      {
+        "key": "cash_capex",
+        "label": "Cash capital purchases"
+      },
+      {
+        "key": "free_cash_flow",
+        "label": "Calculated free cash flow",
+        "definition": "Standalone quarterly operating cash flow less cash capital purchases."
+      }
+    ]
+  }
+}

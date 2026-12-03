@@ -1,0 +1,502 @@
+{
+  "schema_version": "1.0",
+  "data_kind": "production",
+  "report_id": "0001341439-FY2027-Q1",
+  "revision": 3,
+  "revision_reason": "material_update",
+  "supersedes_revision": 2,
+  "validation_status": "passed",
+  "company": {
+    "id": "0001341439",
+    "cik": "0001341439",
+    "ticker": "ORCL",
+    "name": "Oracle"
+  },
+  "period": {
+    "fiscal_year": 2027,
+    "fiscal_period": "Q1",
+    "start": "2026-06-01",
+    "end": "2026-08-31"
+  },
+  "published_at": "2026-09-10T00:00:00-05:00",
+  "published_at_precision": "date",
+  "as_of": "2026-12-03T07:31:13.529Z",
+  "analyzed_at": "2026-12-03T07:31:13.529Z",
+  "coverage": {
+    "earnings_release": "available",
+    "regulatory_filing": "available",
+    "transcript": "pending",
+    "supplemental_financials": "available"
+  },
+  "sources": [
+    {
+      "id": "filing",
+      "title": "Oracle 10-Q — period ended 2026-08-31",
+      "type": "regulatory_filing",
+      "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526389274/orcl-20260831.htm",
+      "published_at": "2026-09-11T00:00:00-05:00",
+      "published_at_precision": "date",
+      "fetched_at": "2026-12-03T07:30:31.002Z"
+    },
+    {
+      "id": "facts",
+      "title": "Oracle SEC XBRL financial facts",
+      "type": "supplemental_financials",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001341439.json",
+      "published_at": "2026-09-11T00:00:00-05:00",
+      "published_at_precision": "date",
+      "fetched_at": "2026-12-03T07:30:32.531Z"
+    },
+    {
+      "id": "release",
+      "title": "Oracle quarterly earnings release",
+      "type": "earnings_release",
+      "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526387905/orcl-ex99_1.htm",
+      "published_at": "2026-09-10T00:00:00-05:00",
+      "published_at_precision": "date",
+      "fetched_at": "2026-12-03T07:30:32.951Z"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "metric-revenue",
+      "source_id": "filing",
+      "locator": "Consolidated financial tables; revenue; 2026-06-01 to 2026-08-31; comparison 2025-06-01 to 2025-08-31",
+      "quote": "19,345"
+    },
+    {
+      "id": "metric-gross_margin",
+      "source_id": "facts",
+      "locator": "Consolidated financial tables; gross_margin; 2026-06-01 to 2026-08-31; comparison 2025-06-01 to 2025-08-31",
+      "quote": "Financial statements"
+    },
+    {
+      "id": "metric-diluted_eps",
+      "source_id": "filing",
+      "locator": "Consolidated financial tables; diluted_eps; 2026-06-01 to 2026-08-31; comparison 2025-06-01 to 2025-08-31",
+      "quote": "1.56"
+    },
+    {
+      "id": "metric-net_income",
+      "source_id": "filing",
+      "locator": "Consolidated financial tables; net_income; 2026-06-01 to 2026-08-31; comparison 2025-06-01 to 2025-08-31",
+      "quote": "4,679"
+    },
+    {
+      "id": "metric-operating_income",
+      "source_id": "filing",
+      "locator": "Consolidated financial tables; operating_income; 2026-06-01 to 2026-08-31; comparison 2025-06-01 to 2025-08-31",
+      "quote": "6,728"
+    },
+    {
+      "id": "metric-operating_cash_flow",
+      "source_id": "filing",
+      "locator": "Consolidated financial tables; operating_cash_flow; 2026-06-01 to 2026-08-31; comparison 2025-06-01 to 2025-08-31",
+      "quote": "23,103"
+    },
+    {
+      "id": "metric-cash_capex",
+      "source_id": "filing",
+      "locator": "Consolidated financial tables; cash_capex; 2026-06-01 to 2026-08-31; comparison 2025-06-01 to 2025-08-31",
+      "quote": "28,499"
+    },
+    {
+      "id": "metric-free_cash_flow",
+      "source_id": "facts",
+      "locator": "Consolidated financial tables; free_cash_flow; 2026-06-01 to 2026-08-31; comparison 2025-06-01 to 2025-08-31",
+      "quote": "-5,396"
+    },
+    {
+      "id": "analysis-release-1",
+      "source_id": "release",
+      "locator": "Issuer disclosure. Search the official document for this excerpt.",
+      "quote": "Oracle Announces Q1 Results Driven by Triple Digit Growth in Cloud Infrastructure Revenues"
+    },
+    {
+      "id": "analysis-release-5",
+      "source_id": "release",
+      "locator": "Issuer disclosure. Search the official document for this excerpt.",
+      "quote": "Oracle’s strong operating income translated to a record Q1 operating cash flow of $23 billion, up 184%. Free"
+    },
+    {
+      "id": "analysis-release-3",
+      "source_id": "release",
+      "locator": "Issuer disclosure. Search the official document for this excerpt.",
+      "quote": "Q1 Cloud Infra (IaaS) Revenue up 121% in USD & up 120% in constant currency to $7.4 billion."
+    },
+    {
+      "id": "analysis-release-2",
+      "source_id": "release",
+      "locator": "Issuer disclosure. Search the official document for this excerpt.",
+      "quote": "Record Q1 Total Cloud Revenues up 62% in USD & up 61% in constant currency to $11.6 billion."
+    },
+    {
+      "id": "analysis-filing-23",
+      "source_id": "filing",
+      "locator": "Issuer disclosure. Search the official document for this excerpt.",
+      "quote": "Total GAAP operating expenses increased by $2.0 billion in reported currency in the first quarter of fiscal 2027"
+    },
+    {
+      "id": "analysis-filing-17",
+      "source_id": "filing",
+      "locator": "Issuer disclosure. Search the official document for this excerpt.",
+      "quote": "As of August 31, 2026, we had $288 billion of additional lease commitments, substantially all related to data"
+    },
+    {
+      "id": "analysis-filing-25",
+      "source_id": "filing",
+      "locator": "Issuer disclosure. Search the official document for this excerpt.",
+      "quote": "Contractual Obligations: During the first quarter of fiscal 2027, we entered into certain significant leases for data centers"
+    },
+    {
+      "id": "analysis-release-4",
+      "source_id": "release",
+      "locator": "Issuer disclosure. Search the official document for this excerpt.",
+      "quote": "Q1 Cloud Apps (SaaS) Revenue up 10% in USD and constant currency to $4.2 billion."
+    }
+  ],
+  "metrics": [
+    {
+      "key": "revenue",
+      "label": "营业收入",
+      "value": 19345000000,
+      "unit": "currency",
+      "currency": "USD",
+      "basis": "GAAP",
+      "period_type": "duration",
+      "period_start": "2026-06-01",
+      "period_end": "2026-08-31",
+      "missing_reason": null,
+      "definition": null,
+      "evidence_ids": [
+        "metric-revenue"
+      ],
+      "comparisons": [
+        {
+          "type": "yoy",
+          "baseline_value": 14926000000,
+          "baseline_start": "2025-06-01",
+          "baseline_end": "2025-08-31",
+          "baseline_evidence_ids": [
+            "metric-revenue"
+          ],
+          "change_pct": 29.606056545625094,
+          "change_pp": null,
+          "unavailable_reason": null
+        }
+      ]
+    },
+    {
+      "key": "gross_margin",
+      "label": "GAAP 毛利率",
+      "value": null,
+      "unit": "percent",
+      "currency": null,
+      "basis": "derived",
+      "period_type": "duration",
+      "period_start": "2026-06-01",
+      "period_end": "2026-08-31",
+      "missing_reason": "尚未核验口径一致的单季度数值。",
+      "definition": "GAAP 毛利金额除以同季收入。",
+      "evidence_ids": [
+        "metric-gross_margin"
+      ],
+      "comparisons": []
+    },
+    {
+      "key": "diluted_eps",
+      "label": "GAAP 摊薄每股收益",
+      "value": 1.56,
+      "unit": "currency_per_share",
+      "currency": "USD",
+      "basis": "GAAP",
+      "period_type": "duration",
+      "period_start": "2026-06-01",
+      "period_end": "2026-08-31",
+      "missing_reason": null,
+      "definition": null,
+      "evidence_ids": [
+        "metric-diluted_eps"
+      ],
+      "comparisons": [
+        {
+          "type": "yoy",
+          "baseline_value": 1.01,
+          "baseline_start": "2025-06-01",
+          "baseline_end": "2025-08-31",
+          "baseline_evidence_ids": [
+            "metric-diluted_eps"
+          ],
+          "change_pct": 54.45544554455446,
+          "change_pp": null,
+          "unavailable_reason": null
+        }
+      ]
+    },
+    {
+      "key": "net_income",
+      "label": "归属股东净利润",
+      "value": 4679000000,
+      "unit": "currency",
+      "currency": "USD",
+      "basis": "GAAP",
+      "period_type": "duration",
+      "period_start": "2026-06-01",
+      "period_end": "2026-08-31",
+      "missing_reason": null,
+      "definition": null,
+      "evidence_ids": [
+        "metric-net_income"
+      ],
+      "comparisons": [
+        {
+          "type": "yoy",
+          "baseline_value": 2927000000,
+          "baseline_start": "2025-06-01",
+          "baseline_end": "2025-08-31",
+          "baseline_evidence_ids": [
+            "metric-net_income"
+          ],
+          "change_pct": 59.85650837034506,
+          "change_pp": null,
+          "unavailable_reason": null
+        }
+      ]
+    },
+    {
+      "key": "operating_income",
+      "label": "GAAP 营业利润",
+      "value": 6728000000,
+      "unit": "currency",
+      "currency": "USD",
+      "basis": "GAAP",
+      "period_type": "duration",
+      "period_start": "2026-06-01",
+      "period_end": "2026-08-31",
+      "missing_reason": null,
+      "definition": null,
+      "evidence_ids": [
+        "metric-operating_income"
+      ],
+      "comparisons": [
+        {
+          "type": "yoy",
+          "baseline_value": 4277000000,
+          "baseline_start": "2025-06-01",
+          "baseline_end": "2025-08-31",
+          "baseline_evidence_ids": [
+            "metric-operating_income"
+          ],
+          "change_pct": 57.30652326397008,
+          "change_pp": null,
+          "unavailable_reason": null
+        }
+      ]
+    },
+    {
+      "key": "operating_cash_flow",
+      "label": "经营活动现金流",
+      "value": 23103000000,
+      "unit": "currency",
+      "currency": "USD",
+      "basis": "GAAP",
+      "period_type": "duration",
+      "period_start": "2026-06-01",
+      "period_end": "2026-08-31",
+      "missing_reason": null,
+      "definition": null,
+      "evidence_ids": [
+        "metric-operating_cash_flow"
+      ],
+      "comparisons": [
+        {
+          "type": "yoy",
+          "baseline_value": 8140000000,
+          "baseline_start": "2025-06-01",
+          "baseline_end": "2025-08-31",
+          "baseline_evidence_ids": [
+            "metric-operating_cash_flow"
+          ],
+          "change_pct": 183.82063882063883,
+          "change_pp": null,
+          "unavailable_reason": null
+        }
+      ]
+    },
+    {
+      "key": "cash_capex",
+      "label": "现金资本购置",
+      "value": 28499000000,
+      "unit": "currency",
+      "currency": "USD",
+      "basis": "GAAP",
+      "period_type": "duration",
+      "period_start": "2026-06-01",
+      "period_end": "2026-08-31",
+      "missing_reason": null,
+      "definition": null,
+      "evidence_ids": [
+        "metric-cash_capex"
+      ],
+      "comparisons": [
+        {
+          "type": "yoy",
+          "baseline_value": 8502000000,
+          "baseline_start": "2025-06-01",
+          "baseline_end": "2025-08-31",
+          "baseline_evidence_ids": [
+            "metric-cash_capex"
+          ],
+          "change_pct": 235.20348153375673,
+          "change_pp": null,
+          "unavailable_reason": null
+        }
+      ]
+    },
+    {
+      "key": "free_cash_flow",
+      "label": "自由现金流（计算值）",
+      "value": -5396000000,
+      "unit": "currency",
+      "currency": "USD",
+      "basis": "derived",
+      "period_type": "duration",
+      "period_start": "2026-06-01",
+      "period_end": "2026-08-31",
+      "missing_reason": null,
+      "definition": "单季经营现金流减现金资本购置。",
+      "evidence_ids": [
+        "metric-free_cash_flow"
+      ],
+      "comparisons": [
+        {
+          "type": "yoy",
+          "baseline_value": -362000000,
+          "baseline_start": "2025-06-01",
+          "baseline_end": "2025-08-31",
+          "baseline_evidence_ids": [
+            "metric-free_cash_flow"
+          ],
+          "change_pct": null,
+          "change_pp": null,
+          "unavailable_reason": "基期非正值，普通增长率不具可比意义。"
+        }
+      ]
+    }
+  ],
+  "guidance": [],
+  "segments": [
+    {
+      "name": "云基础设施",
+      "text": "云基础设施收入大幅增长，主要受IaaS服务强劲需求驱动。该板块表现是公司季度整体收入增长的关键贡献因素。",
+      "evidence_ids": [
+        "analysis-release-3",
+        "analysis-release-2"
+      ]
+    },
+    {
+      "name": "云应用",
+      "text": "云应用收入也有所增加，但增速较基础设施慢。该板块继续为公司提供稳定的收入基础。",
+      "evidence_ids": [
+        "analysis-release-4",
+        "analysis-release-2"
+      ]
+    }
+  ],
+  "follow_ups": [
+    {
+      "id": "next-disclosure-1",
+      "status": "monitoring",
+      "question": "哪些具体因素驱动了云基础设施收入的三位数增长？",
+      "update": "查看下一季度报告中IaaS收入驱动因素的详细分解。",
+      "next_check": "下一次官方业绩公告或申报文件。",
+      "evidence_ids": [
+        "analysis-release-3"
+      ]
+    },
+    {
+      "id": "next-disclosure-2",
+      "status": "monitoring",
+      "question": "公司将如何管理基础设施成本增加对未来利润率的影响？",
+      "update": "审阅管理层在后续财报电话会议上关于成本管理策略的评论。",
+      "next_check": "下一次官方业绩公告或申报文件。",
+      "evidence_ids": [
+        "analysis-filing-23"
+      ]
+    },
+    {
+      "id": "next-disclosure-3",
+      "status": "monitoring",
+      "question": "新的数据中心租赁承诺何时开始？",
+      "update": "检查财务报表附注中的租赁承诺详情。",
+      "next_check": "下一次官方业绩公告或申报文件。",
+      "evidence_ids": [
+        "analysis-filing-17"
+      ]
+    }
+  ],
+  "limitations": [
+    "分析依据已列明的官方材料，资料覆盖情况与尚未核验的单季指标分别列出。",
+    "财务数值与数值指引来自已核验的财报数据，业务分析根据引用的披露材料解读。",
+    "未保留披露前市场一致预期快照。"
+  ],
+  "summary": {
+    "text": "甲骨文公司报告了2027财年第一季度强劲业绩，营收和营业利润同比显著增长。公司强调云收入创纪录且经营现金流强劲，但因重资本投资导致自由现金流转负。",
+    "evidence_ids": [
+      "analysis-release-1",
+      "analysis-release-5"
+    ]
+  },
+  "findings": [
+    {
+      "kind": "fact",
+      "text": "营业收入为 US$193.45亿 (同比 +29.61%)。收入及增速反映销售规模。结合下方业务披露，进一步判断组合和需求。",
+      "evidence_ids": [
+        "metric-revenue"
+      ]
+    },
+    {
+      "kind": "fact",
+      "text": "GAAP 毛利率未核验。GAAP 营业利润为 US$67.28亿 (同比 +57.31%)。归属股东净利润为 US$46.79亿 (同比 +59.86%)。GAAP 摊薄每股收益为 US$1.56 (同比 +54.46%)。毛利率、营业利润和每股收益反映利润表的不同层次。比较报告值与调整值时应保留各自口径。",
+      "evidence_ids": [
+        "metric-gross_margin",
+        "metric-operating_income",
+        "metric-net_income",
+        "metric-diluted_eps"
+      ]
+    },
+    {
+      "kind": "fact",
+      "text": "经营活动现金流为 US$231.03亿 (同比 +183.82%)。现金资本购置为 US$284.99亿 (同比 +235.20%)。自由现金流（计算值）为 -US$53.96亿。将经营现金创造与现金投资结合评价。无法核验的单季现金指标保留为披露缺口。",
+      "evidence_ids": [
+        "metric-operating_cash_flow",
+        "metric-cash_capex",
+        "metric-free_cash_flow"
+      ]
+    },
+    {
+      "kind": "inference",
+      "text": "云基础设施收入增长是主要运营驱动因素，IaaS收入实现三位数增长。该板块表现对季度整体收入扩张贡献显著。",
+      "evidence_ids": [
+        "analysis-release-3",
+        "analysis-release-2"
+      ]
+    },
+    {
+      "kind": "inference",
+      "text": "公司面临盈利权衡，因基础设施成本上升导致运营费用急剧增加。尽管营收增长使营业利润率改善，但资本支出使自由现金流转负。",
+      "evidence_ids": [
+        "analysis-filing-23",
+        "analysis-release-5"
+      ]
+    },
+    {
+      "kind": "risk",
+      "text": "重大风险涉及数据中心的大量未来租赁承诺，这些承诺尚未计入资产负债表。这些长期义务可能影响未来现金流和财务灵活性。",
+      "evidence_ids": [
+        "analysis-filing-17",
+        "analysis-filing-25"
+      ]
+    }
+  ]
+}
