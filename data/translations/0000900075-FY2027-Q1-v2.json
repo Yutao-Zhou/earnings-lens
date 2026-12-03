@@ -1,0 +1,84 @@
+{
+  "report_id": "0000900075-FY2027-Q1",
+  "revision": 2,
+  "en": {
+    "summary": "Copart reported first-quarter fiscal 2027 revenue growth, but gross profit and net income declined year-over-year. The company completed the ACV acquisition in October, contributing to the quarter's results.",
+    "findings": [
+      "Revenue came to $1.21B (YoY +4.84%). Revenue and its growth rate describe the scale of sales. Use the business disclosures below to assess mix and demand.",
+      "GAAP gross margin came to 41.45% (YoY -5.04 pp). GAAP operating income came to $364.42M (YoY -15.39%). Net income attributable to stockholders came to $326.99M (YoY -19.00%). GAAP diluted EPS came to $0.35 (YoY -14.63%). Gross margin, operating profit and EPS capture different layers of the income statement. Compare reported and adjusted metrics on their stated bases.",
+      "Operating cash flow came to $372.75M (YoY -30.36%). Cash capital purchases came to $89.48M (YoY -17.18%). Calculated free cash flow came to $283.27M (YoY -33.69%). Evaluate operating cash generation alongside cash investment. Treat unavailable standalone cash measures as disclosure gaps.",
+      "The company completed the ACV acquisition on October 16, 2026. This transaction contributed revenue and expenses to the quarter, affecting the consolidated results.",
+      "Gross profit decreased while revenue increased, indicating a margin compression. This suggests a tradeoff between revenue growth and profitability in the current period.",
+      "The release notes that forward-looking statements are subject to risks and uncertainties. Actual results may differ materially from projections due to these factors."
+    ],
+    "segments": [
+      {
+        "name": "ACV Acquisition",
+        "text": "The ACV acquisition was completed in October 2026. It contributed specific revenue and expense figures to the quarter's consolidated financials."
+      },
+      {
+        "name": "Core Operations",
+        "text": "Core operations showed revenue growth but faced margin pressure. This reflects the overall financial performance of the company's main business lines."
+      }
+    ],
+    "follow_ups": [
+      {
+        "question": "What is the expected impact of the ACV acquisition on future margins?",
+        "update": "Check the next quarter's earnings release for margin trends.",
+        "next_check": "Next official earnings disclosure or filing."
+      },
+      {
+        "question": "How does the company plan to address the gross margin compression?",
+        "update": "Review management commentary in the next 10-Q filing.",
+        "next_check": "Next official earnings disclosure or filing."
+      },
+      {
+        "question": "What are the key risks associated with the ACV integration?",
+        "update": "Examine the risk factors section in the latest 10-K.",
+        "next_check": "Next official earnings disclosure or filing."
+      }
+    ],
+    "guidance": [],
+    "limitations": [
+      "Analysis uses the linked official materials. Source coverage and unreconciled or unavailable quarterly measures are shown separately.",
+      "Financial values and guidance come from the verified reporting packet. Business commentary interprets the cited disclosures.",
+      "No pre-release consensus snapshot was preserved."
+    ],
+    "metrics": [
+      {
+        "key": "revenue",
+        "label": "Revenue"
+      },
+      {
+        "key": "gross_margin",
+        "label": "GAAP gross margin",
+        "definition": "GAAP gross profit divided by quarterly revenue."
+      },
+      {
+        "key": "diluted_eps",
+        "label": "GAAP diluted EPS"
+      },
+      {
+        "key": "net_income",
+        "label": "Net income attributable to stockholders"
+      },
+      {
+        "key": "operating_income",
+        "label": "GAAP operating income"
+      },
+      {
+        "key": "operating_cash_flow",
+        "label": "Operating cash flow"
+      },
+      {
+        "key": "cash_capex",
+        "label": "Cash capital purchases"
+      },
+      {
+        "key": "free_cash_flow",
+        "label": "Calculated free cash flow",
+        "definition": "Standalone quarterly operating cash flow less cash capital purchases."
+      }
+    ]
+  }
+}
