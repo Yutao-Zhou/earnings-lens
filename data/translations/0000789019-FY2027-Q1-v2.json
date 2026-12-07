@@ -1,0 +1,86 @@
+{
+  "report_id": "0000789019-FY2027-Q1",
+  "revision": 2,
+  "en": {
+    "summary": "Microsoft reported a strong fiscal start with accelerating Microsoft Cloud demand. The company highlighted Azure and productivity services, supported by significant infrastructure investments.",
+    "findings": [
+      "Revenue came to $92.28B (YoY +18.80%). Revenue and its growth rate describe the scale of sales. Use the business disclosures below to assess mix and demand.",
+      "GAAP gross margin came to 67.79% (YoY -1.25 pp). GAAP operating income came to $45.92B (YoY +20.95%). GAAP net income came to $36.63B (YoY +32.01%). GAAP diluted EPS came to $4.92 (YoY +32.26%). Gross margin, operating profit and EPS capture different layers of the income statement. Compare reported and adjusted metrics on their stated bases.",
+      "Operating cash flow came to $58B (YoY +28.73%). Cash capital purchases came to $39.37B (YoY +102.99%). Free cash flow came to $18.63B (YoY -27.39%). Evaluate operating cash generation alongside cash investment. Treat unavailable standalone cash measures as disclosure gaps.",
+      "Microsoft Cloud revenue growth accelerated year-over-year, driven by strong demand across Azure and Microsoft 365 Commercial cloud. This reflects a specific operational driver of increased usage and adoption in the company's core cloud services.",
+      "The company faces a tradeoff between profitability and cash investment, as capital expenditures increased significantly to support AI infrastructure. This investment in short-lived assets like CPUs and GPUs impacts free cash flow while aiming to drive future revenue.",
+      "A material risk is the decline in Windows OEM revenue, driven by prior-year demand for Windows 10 end-of-support and weaker PC market demand. This uncertainty in the consumer hardware segment poses a challenge to overall growth stability."
+    ],
+    "segments": [
+      {
+        "name": "Microsoft Cloud",
+        "text": "Microsoft Cloud revenue reached a high level, with growth accelerating year-over-year. This segment includes Azure and Microsoft 365 Commercial cloud, showing strong demand and adoption."
+      },
+      {
+        "name": "Devices and Consumer",
+        "text": "Windows OEM and Devices revenue decreased, driven by prior-year demand for Windows 10 end-of-support and weaker PC market demand. Inventory levels remain elevated, indicating challenges in this segment."
+      }
+    ],
+    "follow_ups": [
+      {
+        "question": "How does the company plan to manage the impact of elevated inventory levels in the Devices and Consumer segment?",
+        "update": "Check the next quarter's earnings report for updates on inventory levels and sales trends in the Devices and Consumer segment.",
+        "next_check": "Next official earnings disclosure or filing."
+      },
+      {
+        "question": "What is the expected timeline for the return on investment from the significant capital expenditures in AI infrastructure?",
+        "update": "Review management's commentary in future earnings calls for updates on the ROI timeline and performance of AI-related services.",
+        "next_check": "Next official earnings disclosure or filing."
+      },
+      {
+        "question": "How does the company expect to balance the sales mix shift to Azure with maintaining overall gross margins?",
+        "update": "Monitor the gross margin trends in the Microsoft Cloud segment in upcoming quarters to assess the impact of the sales mix shift.",
+        "next_check": "Next official earnings disclosure or filing."
+      }
+    ],
+    "guidance": [
+      "Revenue"
+    ],
+    "limitations": [
+      "Analysis uses the linked official materials. Source coverage and unreconciled or unavailable quarterly measures are shown separately.",
+      "Financial values and guidance come from the verified reporting packet. Business commentary interprets the cited disclosures.",
+      "No pre-release consensus snapshot was preserved."
+    ],
+    "metrics": [
+      {
+        "key": "revenue",
+        "label": "Revenue"
+      },
+      {
+        "key": "gross_margin",
+        "label": "GAAP gross margin",
+        "definition": "GAAP gross profit divided by same-period revenue."
+      },
+      {
+        "key": "diluted_eps",
+        "label": "GAAP diluted EPS"
+      },
+      {
+        "key": "net_income",
+        "label": "GAAP net income"
+      },
+      {
+        "key": "operating_income",
+        "label": "GAAP operating income"
+      },
+      {
+        "key": "operating_cash_flow",
+        "label": "Operating cash flow"
+      },
+      {
+        "key": "cash_capex",
+        "label": "Cash capital purchases"
+      },
+      {
+        "key": "free_cash_flow",
+        "label": "Free cash flow",
+        "definition": "Calculated standalone operating cash flow less cash property and equipment purchases."
+      }
+    ]
+  }
+}
