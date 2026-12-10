@@ -1,0 +1,513 @@
+{
+  "schema_version": "1.0",
+  "data_kind": "production",
+  "report_id": "0000900075-FY2027-Q1",
+  "revision": 3,
+  "revision_reason": "material_update",
+  "supersedes_revision": 2,
+  "validation_status": "passed",
+  "company": {
+    "id": "0000900075",
+    "cik": "0000900075",
+    "ticker": "CPRT",
+    "name": "Copart"
+  },
+  "period": {
+    "fiscal_year": 2027,
+    "fiscal_period": "Q1",
+    "start": "2026-08-01",
+    "end": "2026-10-31"
+  },
+  "published_at": "2026-12-01T12:00:00Z",
+  "published_at_precision": "date",
+  "as_of": "2026-12-10T01:00:46.603Z",
+  "analyzed_at": "2026-12-10T01:00:46.603Z",
+  "coverage": {
+    "earnings_release": "available",
+    "regulatory_filing": "available",
+    "transcript": "pending",
+    "supplemental_financials": "available"
+  },
+  "sources": [
+    {
+      "id": "filing",
+      "title": "Copart 10-Q — period ended 2026-10-31",
+      "type": "regulatory_filing",
+      "url": "https://www.sec.gov/Archives/edgar/data/900075/000119312526492197/cprt-20261031.htm",
+      "published_at": "2026-12-09T12:00:00Z",
+      "published_at_precision": "date",
+      "fetched_at": "2026-12-10T01:00:01.920Z"
+    },
+    {
+      "id": "facts",
+      "title": "Copart SEC XBRL financial facts",
+      "type": "supplemental_financials",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000900075.json",
+      "published_at": "2026-12-09T12:00:00Z",
+      "published_at_precision": "date",
+      "fetched_at": "2026-12-10T01:00:03.019Z"
+    },
+    {
+      "id": "release",
+      "title": "Copart quarterly earnings release",
+      "type": "earnings_release",
+      "url": "https://www.sec.gov/Archives/edgar/data/900075/000119312526482831/cprt-ex99_1.htm",
+      "published_at": "2026-12-01T12:00:00Z",
+      "published_at_precision": "date",
+      "fetched_at": "2026-12-10T01:00:03.299Z"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "metric-revenue",
+      "source_id": "filing",
+      "locator": "Consolidated financial tables; revenue; 2026-08-01 to 2026-10-31; comparison 2025-08-01 to 2025-10-31",
+      "quote": "1,210.944"
+    },
+    {
+      "id": "metric-gross_margin",
+      "source_id": "release",
+      "locator": "Quarterly consolidated income statement: gross profit divided by total service revenues and vehicle sales.",
+      "quote": "41.4525; 46.4921"
+    },
+    {
+      "id": "metric-diluted_eps",
+      "source_id": "release",
+      "locator": "Quarterly consolidated income statement: diluted net income per common share.",
+      "quote": "0.3500; 0.4100"
+    },
+    {
+      "id": "metric-net_income",
+      "source_id": "filing",
+      "locator": "Consolidated financial tables; net_income; 2026-08-01 to 2026-10-31; comparison 2025-08-01 to 2025-10-31",
+      "quote": "326.992"
+    },
+    {
+      "id": "metric-operating_income",
+      "source_id": "filing",
+      "locator": "Consolidated financial tables; operating_income; 2026-08-01 to 2026-10-31; comparison 2025-08-01 to 2025-10-31",
+      "quote": "364.424"
+    },
+    {
+      "id": "metric-operating_cash_flow",
+      "source_id": "filing",
+      "locator": "Consolidated financial tables; operating_cash_flow; 2026-08-01 to 2026-10-31; comparison 2025-08-01 to 2025-10-31",
+      "quote": "428.055"
+    },
+    {
+      "id": "metric-cash_capex",
+      "source_id": "filing",
+      "locator": "Consolidated financial tables; cash_capex; 2026-08-01 to 2026-10-31; comparison 2025-08-01 to 2025-10-31",
+      "quote": "89.481"
+    },
+    {
+      "id": "metric-free_cash_flow",
+      "source_id": "facts",
+      "locator": "Consolidated financial tables; free_cash_flow; 2026-08-01 to 2026-10-31; comparison 2025-08-01 to 2025-10-31",
+      "quote": "338.574"
+    },
+    {
+      "id": "analysis-release-3",
+      "source_id": "release",
+      "locator": "Issuer disclosure. Search the official document for this excerpt.",
+      "quote": "For the three months ended October 31, 2026, revenue, gross profit, and net income attributable to Copart, Inc."
+    },
+    {
+      "id": "analysis-filing-20",
+      "source_id": "filing",
+      "locator": "Issuer disclosure. Search the official document for this excerpt.",
+      "quote": "Service Revenues. The increase in service revenues during the three months ended October 31, 2026 of $29.0 million,"
+    },
+    {
+      "id": "analysis-release-7",
+      "source_id": "release",
+      "locator": "Issuer disclosure. Search the official document for this excerpt.",
+      "quote": "Total operating expenses | | | 846,520 | | | | 724,336 | | | | 16.9 |"
+    },
+    {
+      "id": "analysis-filing-9",
+      "source_id": "filing",
+      "locator": "Issuer disclosure. Search the official document for this excerpt.",
+      "quote": "Total operating expenses | | | 846,520 | | | | 724,336 |"
+    },
+    {
+      "id": "analysis-filing-13",
+      "source_id": "filing",
+      "locator": "Issuer disclosure. Search the official document for this excerpt.",
+      "quote": "The purchase price allocation for ACV is preliminary and is not final for certain acquired assets and assumed"
+    },
+    {
+      "id": "analysis-filing-21",
+      "source_id": "filing",
+      "locator": "Issuer disclosure. Search the official document for this excerpt.",
+      "quote": "Vehicle Sales. The increase in vehicle sales for the three months ended October 31, 2026 of $26.9 million,"
+    },
+    {
+      "id": "analysis-filing-22",
+      "source_id": "filing",
+      "locator": "Issuer disclosure. Search the official document for this excerpt.",
+      "quote": "to a change in mix of vehicles sold. The increase in International, after excluding negative fluctuations in currency"
+    },
+    {
+      "id": "analysis-filing-11",
+      "source_id": "filing",
+      "locator": "Issuer disclosure. Search the official document for this excerpt.",
+      "quote": "On October 16, 2026, the Company acquired 100% of the outstanding shares of ACV Auctions Inc. (“ACV”), a"
+    }
+  ],
+  "metrics": [
+    {
+      "key": "revenue",
+      "label": "营业收入",
+      "value": 1210944000,
+      "unit": "currency",
+      "currency": "USD",
+      "basis": "GAAP",
+      "period_type": "duration",
+      "period_start": "2026-08-01",
+      "period_end": "2026-10-31",
+      "missing_reason": null,
+      "definition": null,
+      "evidence_ids": [
+        "metric-revenue"
+      ],
+      "comparisons": [
+        {
+          "type": "yoy",
+          "baseline_value": 1155030000,
+          "baseline_start": "2025-08-01",
+          "baseline_end": "2025-10-31",
+          "baseline_evidence_ids": [
+            "metric-revenue"
+          ],
+          "change_pct": 4.840913223033172,
+          "change_pp": null,
+          "unavailable_reason": null
+        }
+      ]
+    },
+    {
+      "key": "gross_margin",
+      "label": "GAAP 毛利率",
+      "value": 41.452453622958615,
+      "unit": "percent",
+      "currency": null,
+      "basis": "derived",
+      "period_type": "duration",
+      "period_start": "2026-08-01",
+      "period_end": "2026-10-31",
+      "missing_reason": null,
+      "definition": "GAAP 毛利金额除以同季收入。",
+      "evidence_ids": [
+        "metric-gross_margin"
+      ],
+      "comparisons": [
+        {
+          "type": "yoy",
+          "baseline_value": 46.49212574565163,
+          "baseline_start": "2025-08-01",
+          "baseline_end": "2025-10-31",
+          "baseline_evidence_ids": [
+            "metric-gross_margin"
+          ],
+          "change_pct": null,
+          "change_pp": -5.039672122693013,
+          "unavailable_reason": null
+        }
+      ]
+    },
+    {
+      "key": "diluted_eps",
+      "label": "GAAP 摊薄每股收益",
+      "value": 0.35,
+      "unit": "currency_per_share",
+      "currency": "USD",
+      "basis": "GAAP",
+      "period_type": "duration",
+      "period_start": "2026-08-01",
+      "period_end": "2026-10-31",
+      "missing_reason": null,
+      "definition": null,
+      "evidence_ids": [
+        "metric-diluted_eps"
+      ],
+      "comparisons": [
+        {
+          "type": "yoy",
+          "baseline_value": 0.41,
+          "baseline_start": "2025-08-01",
+          "baseline_end": "2025-10-31",
+          "baseline_evidence_ids": [
+            "metric-diluted_eps"
+          ],
+          "change_pct": -14.634146341463417,
+          "change_pp": null,
+          "unavailable_reason": null
+        }
+      ]
+    },
+    {
+      "key": "net_income",
+      "label": "归属股东净利润",
+      "value": 326992000,
+      "unit": "currency",
+      "currency": "USD",
+      "basis": "GAAP",
+      "period_type": "duration",
+      "period_start": "2026-08-01",
+      "period_end": "2026-10-31",
+      "missing_reason": null,
+      "definition": null,
+      "evidence_ids": [
+        "metric-net_income"
+      ],
+      "comparisons": [
+        {
+          "type": "yoy",
+          "baseline_value": 403714000,
+          "baseline_start": "2025-08-01",
+          "baseline_end": "2025-10-31",
+          "baseline_evidence_ids": [
+            "metric-net_income"
+          ],
+          "change_pct": -19.004047419708016,
+          "change_pp": null,
+          "unavailable_reason": null
+        }
+      ]
+    },
+    {
+      "key": "operating_income",
+      "label": "GAAP 营业利润",
+      "value": 364424000,
+      "unit": "currency",
+      "currency": "USD",
+      "basis": "GAAP",
+      "period_type": "duration",
+      "period_start": "2026-08-01",
+      "period_end": "2026-10-31",
+      "missing_reason": null,
+      "definition": null,
+      "evidence_ids": [
+        "metric-operating_income"
+      ],
+      "comparisons": [
+        {
+          "type": "yoy",
+          "baseline_value": 430694000,
+          "baseline_start": "2025-08-01",
+          "baseline_end": "2025-10-31",
+          "baseline_evidence_ids": [
+            "metric-operating_income"
+          ],
+          "change_pct": -15.386794336582355,
+          "change_pp": null,
+          "unavailable_reason": null
+        }
+      ]
+    },
+    {
+      "key": "operating_cash_flow",
+      "label": "经营活动现金流",
+      "value": 428055000,
+      "unit": "currency",
+      "currency": "USD",
+      "basis": "GAAP",
+      "period_type": "duration",
+      "period_start": "2026-08-01",
+      "period_end": "2026-10-31",
+      "missing_reason": null,
+      "definition": null,
+      "evidence_ids": [
+        "metric-operating_cash_flow"
+      ],
+      "comparisons": [
+        {
+          "type": "yoy",
+          "baseline_value": 535253000,
+          "baseline_start": "2025-08-01",
+          "baseline_end": "2025-10-31",
+          "baseline_evidence_ids": [
+            "metric-operating_cash_flow"
+          ],
+          "change_pct": -20.027538379046916,
+          "change_pp": null,
+          "unavailable_reason": null
+        }
+      ]
+    },
+    {
+      "key": "cash_capex",
+      "label": "现金资本购置",
+      "value": 89481000,
+      "unit": "currency",
+      "currency": "USD",
+      "basis": "GAAP",
+      "period_type": "duration",
+      "period_start": "2026-08-01",
+      "period_end": "2026-10-31",
+      "missing_reason": null,
+      "definition": null,
+      "evidence_ids": [
+        "metric-cash_capex"
+      ],
+      "comparisons": [
+        {
+          "type": "yoy",
+          "baseline_value": 108042000,
+          "baseline_start": "2025-08-01",
+          "baseline_end": "2025-10-31",
+          "baseline_evidence_ids": [
+            "metric-cash_capex"
+          ],
+          "change_pct": -17.179430221580493,
+          "change_pp": null,
+          "unavailable_reason": null
+        }
+      ]
+    },
+    {
+      "key": "free_cash_flow",
+      "label": "自由现金流（计算值）",
+      "value": 338574000,
+      "unit": "currency",
+      "currency": "USD",
+      "basis": "derived",
+      "period_type": "duration",
+      "period_start": "2026-08-01",
+      "period_end": "2026-10-31",
+      "missing_reason": null,
+      "definition": "单季经营现金流减现金资本购置。",
+      "evidence_ids": [
+        "metric-free_cash_flow"
+      ],
+      "comparisons": [
+        {
+          "type": "yoy",
+          "baseline_value": 427211000,
+          "baseline_start": "2025-08-01",
+          "baseline_end": "2025-10-31",
+          "baseline_evidence_ids": [
+            "metric-free_cash_flow"
+          ],
+          "change_pct": -20.747827186097734,
+          "change_pp": null,
+          "unavailable_reason": null
+        }
+      ]
+    }
+  ],
+  "guidance": [],
+  "segments": [
+    {
+      "name": "美国业务",
+      "text": "美国服务收入因 ACV 收购而增加，抵消了业务量下降的影响。美国车辆销售主要因业务量增加而增长，尽管单车收入有所下降。",
+      "evidence_ids": [
+        "analysis-filing-20",
+        "analysis-filing-21"
+      ]
+    },
+    {
+      "name": "国际业务",
+      "text": "国际服务收入因业务量和单车收入增加而增长。国际板块的车辆销售也增加，主要受业务量增长和销售车辆组合变化驱动。",
+      "evidence_ids": [
+        "analysis-filing-20",
+        "analysis-filing-22"
+      ]
+    }
+  ],
+  "follow_ups": [
+    {
+      "id": "next-disclosure-1",
+      "status": "monitoring",
+      "question": "ACV 收购价格分配的最终确定将如何影响未来财务报表？",
+      "update": "查看下一季度报告中关于收购价格分配更新的说明，以及商誉或无形资产的任何调整。",
+      "next_check": "下一次官方业绩公告或申报文件。",
+      "evidence_ids": [
+        "analysis-filing-13"
+      ]
+    },
+    {
+      "id": "next-disclosure-2",
+      "status": "monitoring",
+      "question": "哪些具体成本驱动因素导致总运营费用增加？",
+      "update": "审阅管理层讨论与分析部分，了解运营费用的详细分解及成本管理的相关评论。",
+      "next_check": "下一次官方业绩公告或申报文件。",
+      "evidence_ids": [
+        "analysis-release-7"
+      ]
+    },
+    {
+      "id": "next-disclosure-3",
+      "status": "monitoring",
+      "question": "公司计划如何整合 ACV 以实现协同效应并提高盈利能力？",
+      "update": "查找关于整合计划的披露，包括利用 ACV 数字市场和 Copart 实体基础设施的具体举措。",
+      "next_check": "下一次官方业绩公告或申报文件。",
+      "evidence_ids": [
+        "analysis-filing-11"
+      ]
+    }
+  ],
+  "limitations": [
+    "分析依据已列明的官方材料，资料覆盖情况与尚未核验的单季指标分别列出。",
+    "财务数值与数值指引来自已核验的财报数据，业务分析根据引用的披露材料解读。",
+    "未保留披露前市场一致预期快照。"
+  ],
+  "summary": {
+    "text": "Copart 报告了 2027 财年第一季度收入增长，主要受 ACV 收购和国际业务量增加驱动。然而，由于运营费用增加和收购相关成本，毛利率和净利润同比下降。",
+    "evidence_ids": [
+      "analysis-release-3",
+      "analysis-filing-20"
+    ]
+  },
+  "findings": [
+    {
+      "kind": "fact",
+      "text": "营业收入为 US$12.11亿 (同比 +4.84%)。收入及增速反映销售规模。结合下方业务披露，进一步判断组合和需求。",
+      "evidence_ids": [
+        "metric-revenue"
+      ]
+    },
+    {
+      "kind": "fact",
+      "text": "GAAP 毛利率为 41.45% (同比 -5.04 个百分点)。GAAP 营业利润为 US$3.64亿 (同比 -15.39%)。归属股东净利润为 US$3.27亿 (同比 -19.00%)。GAAP 摊薄每股收益为 US$0.35 (同比 -14.63%)。毛利率、营业利润和每股收益反映利润表的不同层次。比较报告值与调整值时应保留各自口径。",
+      "evidence_ids": [
+        "metric-gross_margin",
+        "metric-operating_income",
+        "metric-net_income",
+        "metric-diluted_eps"
+      ]
+    },
+    {
+      "kind": "fact",
+      "text": "经营活动现金流为 US$4.28亿 (同比 -20.03%)。现金资本购置为 US$8948.1万 (同比 -17.18%)。自由现金流（计算值）为 US$3.39亿 (同比 -20.75%)。将经营现金创造与现金投资结合评价。无法核验的单季现金指标保留为披露缺口。",
+      "evidence_ids": [
+        "metric-operating_cash_flow",
+        "metric-cash_capex",
+        "metric-free_cash_flow"
+      ]
+    },
+    {
+      "kind": "inference",
+      "text": "服务收入增长主要受美国 ACV 收购和国际业务量增加驱动。美国收入增长抵消了业务量下降的影响，而国际增长则得益于业务量和单车收入的双重提升。",
+      "evidence_ids": [
+        "analysis-filing-20"
+      ]
+    },
+    {
+      "kind": "inference",
+      "text": "公司面临盈利权衡，因为总运营费用同比显著增加。尽管收入增长，但成本上升导致毛利率和净利润下降。",
+      "evidence_ids": [
+        "analysis-release-7",
+        "analysis-filing-9"
+      ]
+    },
+    {
+      "kind": "risk",
+      "text": "一项重大风险是 ACV 收购价格分配仍处于初步阶段。公司预计在计量期内完成估值，这可能影响未来财务报表。",
+      "evidence_ids": [
+        "analysis-filing-13"
+      ]
+    }
+  ]
+}

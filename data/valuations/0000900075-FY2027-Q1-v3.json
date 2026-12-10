@@ -1,0 +1,72 @@
+{
+  "report_id": "0000900075-FY2027-Q1",
+  "revision": 3,
+  "method": "forward_pe",
+  "as_of": "2026-12-09",
+  "currency": "USD",
+  "revenue_anchor": {
+    "amount": 4722123000,
+    "kind": "ttm",
+    "description": {
+      "en": "Trailing 12-month revenue (USD billions) combines the last full year (4.6662) with this year's reported year-to-date revenue (1.2109) less the matching prior-year period (1.155).",
+      "zh": "最近十二个月营收以十亿 USD 计：上个完整财年 4.6662，加本财年累计 1.2109，减去上年同期累计 1.155。"
+    }
+  },
+  "shares": {
+    "count": 930813000,
+    "basis": "quarter_diluted",
+    "description": {
+      "en": "The model holds the latest reported standalone quarter’s diluted weighted-average share count constant.",
+      "zh": "模型固定采用本季已披露的加权平均摊薄股数。"
+    }
+  },
+  "capital": null,
+  "source_ids": [
+    "filing"
+  ],
+  "additional_sources": [
+    {
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000900075.json",
+      "label": {
+        "en": "SEC company facts · financial and share disclosures",
+        "zh": "SEC 公司财务数据：财务和股数披露"
+      }
+    }
+  ],
+  "method_note": {
+    "en": "Growth, normalized net margin and forward P/E are research assumptions. Multiples reflect the expected persistence of earnings and company-specific risk. The denominator is held constant across scenarios. Scenario assumptions last reviewed 2026-12-01.",
+    "zh": "增长、常态净利率和远期市盈率均为研究假设。倍数反映对盈利持续性和公司特有风险的判断。三个情景使用相同股数。 情景假设上次复核日期为 2026-12-01。"
+  },
+  "scenarios": [
+    {
+      "case": "bear",
+      "revenue_growth": 0.02,
+      "net_margin": 0.27,
+      "multiple": 19,
+      "rationale": {
+        "en": "Insurer volumes remain soft and acquisition integration and yard costs weigh on earnings.",
+        "zh": "保险客户委托量仍偏弱，并购整合与场地成本拖累盈利。"
+      }
+    },
+    {
+      "case": "base",
+      "revenue_growth": 0.13,
+      "net_margin": 0.3,
+      "multiple": 24,
+      "rationale": {
+        "en": "International auction activity expands and the acquired wholesale platform adds sales, with lower consolidated margins during integration.",
+        "zh": "国际拍卖业务增长，收购的批发平台增加营收，整合期的合并净利率较低。"
+      }
+    },
+    {
+      "case": "bull",
+      "revenue_growth": 0.22,
+      "net_margin": 0.325,
+      "multiple": 29,
+      "rationale": {
+        "en": "Higher auction volumes, better yard utilization and dealer adoption support stronger operating leverage.",
+        "zh": "拍卖量提高、场地利用率改善以及经销商采用率提升，带来较强经营杠杆。"
+      }
+    }
+  ]
+}

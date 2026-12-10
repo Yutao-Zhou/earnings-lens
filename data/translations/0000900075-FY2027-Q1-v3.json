@@ -1,0 +1,84 @@
+{
+  "report_id": "0000900075-FY2027-Q1",
+  "revision": 3,
+  "en": {
+    "summary": "Copart reported first-quarter fiscal 2027 revenue growth driven by the ACV acquisition and international volume gains. However, gross margin and net income declined year-over-year due to increased operating expenses and acquisition-related costs.",
+    "findings": [
+      "Revenue came to $1.21B (YoY +4.84%). Revenue and its growth rate describe the scale of sales. Use the business disclosures below to assess mix and demand.",
+      "GAAP gross margin came to 41.45% (YoY -5.04 pp). GAAP operating income came to $364.42M (YoY -15.39%). Net income attributable to stockholders came to $326.99M (YoY -19.00%). GAAP diluted EPS came to $0.35 (YoY -14.63%). Gross margin, operating profit and EPS capture different layers of the income statement. Compare reported and adjusted metrics on their stated bases.",
+      "Operating cash flow came to $428.06M (YoY -20.03%). Cash capital purchases came to $89.48M (YoY -17.18%). Calculated free cash flow came to $338.57M (YoY -20.75%). Evaluate operating cash generation alongside cash investment. Treat unavailable standalone cash measures as disclosure gaps.",
+      "Service revenue growth was primarily driven by the ACV acquisition in the U.S. and volume increases internationally. The U.S. revenue rise was offset by a decrease in volume, while international growth was supported by both volume and revenue per car.",
+      "The company faced a profitability tradeoff as total operating expenses increased significantly year-over-year. This rise in costs contributed to the decline in gross margin and net income despite revenue growth.",
+      "A material risk is the preliminary nature of the ACV purchase price allocation. The company expects to finalize the valuation within the measurement period, which could impact future financial statements."
+    ],
+    "segments": [
+      {
+        "name": "U.S. Operations",
+        "text": "U.S. service revenue increased due to the ACV acquisition, which offset a decrease in volume. Vehicle sales in the U.S. grew primarily due to an increase in volume, despite a decrease in revenue per car."
+      },
+      {
+        "name": "International Operations",
+        "text": "International service revenue grew due to increases in both volume and revenue per car. Vehicle sales in the international segment also increased, driven by volume growth and a change in the mix of vehicles sold."
+      }
+    ],
+    "follow_ups": [
+      {
+        "question": "How will the finalization of the ACV purchase price allocation impact future financial statements?",
+        "update": "Check the next quarterly report for updates on the purchase price allocation and any adjustments to goodwill or intangible assets.",
+        "next_check": "Next official earnings disclosure or filing."
+      },
+      {
+        "question": "What specific cost drivers contributed to the increase in total operating expenses?",
+        "update": "Review the management discussion and analysis section for a detailed breakdown of operating expenses and any commentary on cost management.",
+        "next_check": "Next official earnings disclosure or filing."
+      },
+      {
+        "question": "How does the company plan to integrate ACV to achieve synergies and improve profitability?",
+        "update": "Look for disclosures on integration plans, including any specific initiatives to leverage ACV's digital marketplace and Copart's physical infrastructure.",
+        "next_check": "Next official earnings disclosure or filing."
+      }
+    ],
+    "guidance": [],
+    "limitations": [
+      "Analysis uses the linked official materials. Source coverage and unreconciled or unavailable quarterly measures are shown separately.",
+      "Financial values and guidance come from the verified reporting packet. Business commentary interprets the cited disclosures.",
+      "No pre-release consensus snapshot was preserved."
+    ],
+    "metrics": [
+      {
+        "key": "revenue",
+        "label": "Revenue"
+      },
+      {
+        "key": "gross_margin",
+        "label": "GAAP gross margin",
+        "definition": "GAAP gross profit divided by quarterly revenue."
+      },
+      {
+        "key": "diluted_eps",
+        "label": "GAAP diluted EPS"
+      },
+      {
+        "key": "net_income",
+        "label": "Net income attributable to stockholders"
+      },
+      {
+        "key": "operating_income",
+        "label": "GAAP operating income"
+      },
+      {
+        "key": "operating_cash_flow",
+        "label": "Operating cash flow"
+      },
+      {
+        "key": "cash_capex",
+        "label": "Cash capital purchases"
+      },
+      {
+        "key": "free_cash_flow",
+        "label": "Calculated free cash flow",
+        "definition": "Standalone quarterly operating cash flow less cash capital purchases."
+      }
+    ]
+  }
+}
