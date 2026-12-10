@@ -1,0 +1,622 @@
+{
+  "schema_version": "1.0",
+  "data_kind": "production",
+  "report_id": "0000789019-FY2027-Q1",
+  "revision": 3,
+  "revision_reason": "material_update",
+  "supersedes_revision": 2,
+  "validation_status": "passed",
+  "company": {
+    "id": "0000789019",
+    "cik": "0000789019",
+    "ticker": "MSFT",
+    "name": "Microsoft"
+  },
+  "period": {
+    "fiscal_year": 2027,
+    "fiscal_period": "Q1",
+    "start": "2026-07-01",
+    "end": "2026-09-30"
+  },
+  "published_at": "2026-10-28T00:00:00-05:00",
+  "published_at_precision": "date",
+  "as_of": "2026-12-10T08:30:39.045Z",
+  "analyzed_at": "2026-12-10T08:30:39.045Z",
+  "coverage": {
+    "earnings_release": "available",
+    "regulatory_filing": "pending",
+    "transcript": "available"
+  },
+  "metrics": [
+    {
+      "key": "revenue",
+      "label": "营业收入",
+      "value": 92279000000,
+      "unit": "currency",
+      "currency": "USD",
+      "basis": "GAAP",
+      "period_type": "duration",
+      "period_start": "2026-07-01",
+      "period_end": "2026-09-30",
+      "missing_reason": null,
+      "definition": null,
+      "evidence_ids": [
+        "income"
+      ],
+      "comparisons": [
+        {
+          "type": "yoy",
+          "baseline_value": 77673000000,
+          "baseline_start": "2025-07-01",
+          "baseline_end": "2025-09-30",
+          "baseline_evidence_ids": [
+            "income",
+            "previous",
+            "period"
+          ],
+          "change_pct": 18.804475171552525,
+          "change_pp": null,
+          "unavailable_reason": null
+        },
+        {
+          "type": "qoq",
+          "baseline_value": 90007000000,
+          "baseline_start": "2026-04-01",
+          "baseline_end": "2026-06-30",
+          "baseline_evidence_ids": [
+            "income",
+            "previous",
+            "period"
+          ],
+          "change_pct": 2.5242481140355766,
+          "change_pp": null,
+          "unavailable_reason": null
+        }
+      ]
+    },
+    {
+      "key": "gross_margin",
+      "label": "GAAP 毛利率（计算值）",
+      "value": 67.79332242438691,
+      "unit": "percent",
+      "currency": null,
+      "basis": "GAAP",
+      "period_type": "duration",
+      "period_start": "2026-07-01",
+      "period_end": "2026-09-30",
+      "missing_reason": null,
+      "definition": "各季 GAAP 毛利金额 ÷ 同季营业收入；由原始报表金额计算。",
+      "evidence_ids": [
+        "income"
+      ],
+      "comparisons": [
+        {
+          "type": "yoy",
+          "baseline_value": 69.04587179586214,
+          "baseline_start": "2025-07-01",
+          "baseline_end": "2025-09-30",
+          "baseline_evidence_ids": [
+            "income",
+            "previous",
+            "period"
+          ],
+          "change_pct": null,
+          "change_pp": -1.2525493714752258,
+          "unavailable_reason": null
+        },
+        {
+          "type": "qoq",
+          "baseline_value": 67.1969957892164,
+          "baseline_start": "2026-04-01",
+          "baseline_end": "2026-06-30",
+          "baseline_evidence_ids": [
+            "income",
+            "previous",
+            "period"
+          ],
+          "change_pct": null,
+          "change_pp": 0.596326635170513,
+          "unavailable_reason": null
+        }
+      ]
+    },
+    {
+      "key": "diluted_eps",
+      "label": "GAAP 摊薄每股收益",
+      "value": 4.92,
+      "unit": "currency_per_share",
+      "currency": "USD",
+      "basis": "GAAP",
+      "period_type": "duration",
+      "period_start": "2026-07-01",
+      "period_end": "2026-09-30",
+      "missing_reason": null,
+      "definition": null,
+      "evidence_ids": [
+        "income"
+      ],
+      "comparisons": [
+        {
+          "type": "yoy",
+          "baseline_value": 3.72,
+          "baseline_start": "2025-07-01",
+          "baseline_end": "2025-09-30",
+          "baseline_evidence_ids": [
+            "income",
+            "previous",
+            "period"
+          ],
+          "change_pct": 32.258064516129025,
+          "change_pp": null,
+          "unavailable_reason": null
+        },
+        {
+          "type": "qoq",
+          "baseline_value": 4.81,
+          "baseline_start": "2026-04-01",
+          "baseline_end": "2026-06-30",
+          "baseline_evidence_ids": [
+            "income",
+            "previous",
+            "period"
+          ],
+          "change_pct": 2.2869022869022926,
+          "change_pp": null,
+          "unavailable_reason": null
+        }
+      ]
+    },
+    {
+      "key": "net_income",
+      "label": "GAAP 净利润",
+      "value": 36629000000,
+      "unit": "currency",
+      "currency": "USD",
+      "basis": "GAAP",
+      "period_type": "duration",
+      "period_start": "2026-07-01",
+      "period_end": "2026-09-30",
+      "missing_reason": null,
+      "definition": null,
+      "evidence_ids": [
+        "income"
+      ],
+      "comparisons": [
+        {
+          "type": "yoy",
+          "baseline_value": 27747000000,
+          "baseline_start": "2025-07-01",
+          "baseline_end": "2025-09-30",
+          "baseline_evidence_ids": [
+            "income",
+            "previous",
+            "period"
+          ],
+          "change_pct": 32.0106678199445,
+          "change_pp": null,
+          "unavailable_reason": null
+        },
+        {
+          "type": "qoq",
+          "baseline_value": 35766000000,
+          "baseline_start": "2026-04-01",
+          "baseline_end": "2026-06-30",
+          "baseline_evidence_ids": [
+            "income",
+            "previous",
+            "period"
+          ],
+          "change_pct": 2.4129061119498862,
+          "change_pp": null,
+          "unavailable_reason": null
+        }
+      ]
+    },
+    {
+      "key": "operating_income",
+      "label": "GAAP 营业利润",
+      "value": 45915000000,
+      "unit": "currency",
+      "currency": "USD",
+      "basis": "GAAP",
+      "period_type": "duration",
+      "period_start": "2026-07-01",
+      "period_end": "2026-09-30",
+      "missing_reason": null,
+      "definition": null,
+      "evidence_ids": [
+        "income"
+      ],
+      "comparisons": [
+        {
+          "type": "yoy",
+          "baseline_value": 37961000000,
+          "baseline_start": "2025-07-01",
+          "baseline_end": "2025-09-30",
+          "baseline_evidence_ids": [
+            "income",
+            "previous",
+            "period"
+          ],
+          "change_pct": 20.95308342772846,
+          "change_pp": null,
+          "unavailable_reason": null
+        },
+        {
+          "type": "qoq",
+          "baseline_value": 40603000000,
+          "baseline_start": "2026-04-01",
+          "baseline_end": "2026-06-30",
+          "baseline_evidence_ids": [
+            "income",
+            "previous",
+            "period"
+          ],
+          "change_pct": 13.082777134694478,
+          "change_pp": null,
+          "unavailable_reason": null
+        }
+      ]
+    },
+    {
+      "key": "operating_cash_flow",
+      "label": "经营活动现金流",
+      "value": 58000000000,
+      "unit": "currency",
+      "currency": "USD",
+      "basis": "GAAP",
+      "period_type": "duration",
+      "period_start": "2026-07-01",
+      "period_end": "2026-09-30",
+      "missing_reason": null,
+      "definition": null,
+      "evidence_ids": [
+        "cash"
+      ],
+      "comparisons": [
+        {
+          "type": "yoy",
+          "baseline_value": 45057000000,
+          "baseline_start": "2025-07-01",
+          "baseline_end": "2025-09-30",
+          "baseline_evidence_ids": [
+            "cash",
+            "previous",
+            "period"
+          ],
+          "change_pct": 28.725836163082306,
+          "change_pp": null,
+          "unavailable_reason": null
+        },
+        {
+          "type": "qoq",
+          "baseline_value": 55441000000,
+          "baseline_start": "2026-04-01",
+          "baseline_end": "2026-06-30",
+          "baseline_evidence_ids": [
+            "cash",
+            "previous",
+            "period"
+          ],
+          "change_pct": 4.615717609711223,
+          "change_pp": null,
+          "unavailable_reason": null
+        }
+      ]
+    },
+    {
+      "key": "cash_capex",
+      "label": "现金购置物业及设备",
+      "value": 39367000000,
+      "unit": "currency",
+      "currency": "USD",
+      "basis": "GAAP",
+      "period_type": "duration",
+      "period_start": "2026-07-01",
+      "period_end": "2026-09-30",
+      "missing_reason": null,
+      "definition": null,
+      "evidence_ids": [
+        "cash"
+      ],
+      "comparisons": [
+        {
+          "type": "yoy",
+          "baseline_value": 19394000000,
+          "baseline_start": "2025-07-01",
+          "baseline_end": "2025-09-30",
+          "baseline_evidence_ids": [
+            "cash",
+            "previous"
+          ],
+          "change_pct": 102.98545942043931,
+          "change_pp": null,
+          "unavailable_reason": null
+        },
+        {
+          "type": "qoq",
+          "baseline_value": 35802000000,
+          "baseline_start": "2026-04-01",
+          "baseline_end": "2026-06-30",
+          "baseline_evidence_ids": [
+            "cash",
+            "previous"
+          ],
+          "change_pct": 9.957544271269757,
+          "change_pp": null,
+          "unavailable_reason": null
+        }
+      ]
+    },
+    {
+      "key": "free_cash_flow",
+      "label": "自由现金流（计算值）",
+      "value": 18633000000,
+      "unit": "currency",
+      "currency": "USD",
+      "basis": "derived",
+      "period_type": "duration",
+      "period_start": "2026-07-01",
+      "period_end": "2026-09-30",
+      "missing_reason": null,
+      "definition": "单季经营现金流 − 单季现金购置物业及设备；不以包含融资租赁的投资口径 CapEx 替代现金购置金额。",
+      "evidence_ids": [
+        "cash"
+      ],
+      "comparisons": [
+        {
+          "type": "yoy",
+          "baseline_value": 25663000000,
+          "baseline_start": "2025-07-01",
+          "baseline_end": "2025-09-30",
+          "baseline_evidence_ids": [
+            "cash",
+            "previous"
+          ],
+          "change_pct": -27.39352375014612,
+          "change_pp": null,
+          "unavailable_reason": null
+        },
+        {
+          "type": "qoq",
+          "baseline_value": 19639000000,
+          "baseline_start": "2026-04-01",
+          "baseline_end": "2026-06-30",
+          "baseline_evidence_ids": [
+            "cash",
+            "previous"
+          ],
+          "change_pct": -5.122460410407859,
+          "change_pp": null,
+          "unavailable_reason": null
+        }
+      ]
+    }
+  ],
+  "guidance": [
+    {
+      "label": "营业收入",
+      "target_period": "FY2027 Q2",
+      "period_start": "2026-10-01",
+      "period_end": "2026-12-31",
+      "low": 96000000000,
+      "high": 97100000000,
+      "unit": "currency",
+      "currency": "USD",
+      "basis": "GAAP",
+      "evidence_ids": [
+        "guidance"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "release",
+      "title": "Microsoft FY2027 Q1 earnings release",
+      "type": "earnings_release",
+      "url": "https://www.microsoft.com/en-us/Investor/earnings/FY-2027-Q1/press-release-webcast",
+      "published_at": "2026-10-28T00:00:00-05:00",
+      "published_at_precision": "date",
+      "fetched_at": "2026-12-10T07:30:04.418Z"
+    },
+    {
+      "id": "previous-release",
+      "title": "Microsoft FY2026 Q4 earnings release",
+      "type": "earnings_release",
+      "url": "https://www.microsoft.com/en-us/investor/earnings/fy-2026-q4/press-release-webcast",
+      "published_at": "2026-07-29T00:00:00-05:00",
+      "published_at_precision": "date",
+      "fetched_at": "2026-12-10T07:30:04.551Z"
+    },
+    {
+      "id": "year-ago-release",
+      "title": "Microsoft FY2026 Q1 earnings release",
+      "type": "earnings_release",
+      "url": "https://www.microsoft.com/en-us/investor/earnings/fy-2026-q1/press-release-webcast",
+      "published_at": "2025-10-29T00:00:00-05:00",
+      "published_at_precision": "date",
+      "fetched_at": "2026-12-10T07:30:04.816Z"
+    },
+    {
+      "id": "call",
+      "title": "Microsoft FY2027 Q1 official earnings-call transcript",
+      "type": "transcript",
+      "url": "https://www.microsoft.com/en-us/investor/events/fy-2027/earnings-fy-2027-q1",
+      "published_at": "2026-10-28T00:00:00-05:00",
+      "published_at_precision": "date",
+      "fetched_at": "2026-12-10T07:30:04.992Z"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "income",
+      "source_id": "release",
+      "locator": "Income statements; standalone three months; current and year-ago revenue, gross profit, net income, and diluted EPS.",
+      "quote": "92,279"
+    },
+    {
+      "id": "cash",
+      "source_id": "release",
+      "locator": "Cash flow statements; standalone three months; operating cash flow and cash additions to property and equipment.",
+      "quote": "58,000"
+    },
+    {
+      "id": "previous",
+      "source_id": "previous-release",
+      "locator": "Income and cash-flow statements; standalone preceding quarter, using the first three-month columns.",
+      "quote": "90,007"
+    },
+    {
+      "id": "period",
+      "source_id": "year-ago-release",
+      "locator": "Income-statement reporting-period header; year-ago standalone quarter.",
+      "quote": "Three Months Ended September 30,"
+    },
+    {
+      "id": "cloud-growth",
+      "source_id": "release",
+      "locator": "Business highlights; Microsoft Cloud revenue and Azure reported-currency revenue growth. Cloud is an aggregate, not an additional reportable segment.",
+      "quote": "Azure revenue increased 48%"
+    },
+    {
+      "id": "guidance",
+      "source_id": "call",
+      "locator": "Management outlook; next-quarter total-company revenue range; expectations, not realized results.",
+      "quote": "$96 and $97.1 billion"
+    },
+    {
+      "id": "investment",
+      "source_id": "call",
+      "locator": "CFO commentary; investment-basis capital expenditure, finance leases, and cash PPE use different measurement/timing conventions.",
+      "quote": "$45.2 billion"
+    },
+    {
+      "id": "analysis-release-1",
+      "source_id": "release",
+      "locator": "Issuer disclosure. Search the official document for this excerpt.",
+      "quote": "“We delivered a strong start to the fiscal year with Microsoft Cloud revenue of $63.9 billion, with growth"
+    },
+    {
+      "id": "analysis-call-10",
+      "source_id": "call",
+      "locator": "Issuer disclosure. Search the official document for this excerpt.",
+      "quote": "Now to Microsoft Cloud. Revenue was $63.9 billion and growth accelerated to 30% and 31% in constant currency,"
+    },
+    {
+      "id": "analysis-call-6",
+      "source_id": "call",
+      "locator": "Issuer disclosure. Search the official document for this excerpt.",
+      "quote": "Capital expenditures were $45.2 billion, as some third-party capacity deliveries we expected in Q1 were delayed. Roughly three"
+    },
+    {
+      "id": "analysis-call-14",
+      "source_id": "call",
+      "locator": "Issuer disclosure. Search the official document for this excerpt.",
+      "quote": "And Windows OEM and Devices revenue decreased 22%. Windows OEM revenue was below expectations and decreased 27% and"
+    }
+  ],
+  "summary": {
+    "text": "微软报告了强劲的财年初始表现，收入增长由加速的微软云需求驱动。公司指出，收入、营业利润和每股收益的结果均超出预期。",
+    "evidence_ids": [
+      "analysis-release-1"
+    ]
+  },
+  "findings": [
+    {
+      "kind": "fact",
+      "text": "营业收入为 US$922.79亿 (同比 +18.80%)。收入及增速反映销售规模。结合下方业务披露，进一步判断组合和需求。",
+      "evidence_ids": [
+        "income"
+      ]
+    },
+    {
+      "kind": "fact",
+      "text": "GAAP 毛利率（计算值）为 67.79% (同比 -1.25 个百分点)。GAAP 营业利润为 US$459.15亿 (同比 +20.95%)。GAAP 净利润为 US$366.29亿 (同比 +32.01%)。GAAP 摊薄每股收益为 US$4.92 (同比 +32.26%)。毛利率、营业利润和每股收益反映利润表的不同层次。比较报告值与调整值时应保留各自口径。",
+      "evidence_ids": [
+        "income"
+      ]
+    },
+    {
+      "kind": "fact",
+      "text": "经营活动现金流为 US$580亿 (同比 +28.73%)。现金购置物业及设备为 US$393.67亿 (同比 +102.99%)。自由现金流（计算值）为 US$186.33亿 (同比 -27.39%)。将经营现金创造与现金投资结合评价。无法核验的单季现金指标保留为披露缺口。",
+      "evidence_ids": [
+        "cash"
+      ]
+    },
+    {
+      "kind": "inference",
+      "text": "微软云收入同比增长加速，反映了Azure和M365商业云的强大需求。这种加速得益于环比美元增加额同比接近翻倍。",
+      "evidence_ids": [
+        "analysis-call-10"
+      ]
+    },
+    {
+      "kind": "inference",
+      "text": "资本支出规模庞大，其中约四分之三用于CPU和GPU等短期资产。这种对AI基础设施的投资部分抵消了强劲云账单对自由现金流的利好。",
+      "evidence_ids": [
+        "analysis-call-6"
+      ]
+    },
+    {
+      "kind": "risk",
+      "text": "Windows OEM收入同比显著下降，主要受去年Windows 10支持结束的需求和库存减少影响。库存水平仍然偏高，对未来的设备销售构成风险。",
+      "evidence_ids": [
+        "analysis-call-14"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "name": "微软云",
+      "text": "微软云收入规模庞大，同比增长加速。公司指出，环比美元增加额接近翻倍，反映了Azure和M365商业云的强劲需求。",
+      "evidence_ids": [
+        "analysis-call-10"
+      ]
+    },
+    {
+      "name": "Windows OEM和设备",
+      "text": "Windows OEM和设备收入同比显著下降。下降主要受去年Windows 10支持结束的需求、OEM和渠道合作伙伴的库存减少以及PC市场需求疲软影响。",
+      "evidence_ids": [
+        "analysis-call-14"
+      ]
+    }
+  ],
+  "follow_ups": [
+    {
+      "id": "next-disclosure-1",
+      "status": "monitoring",
+      "question": "Windows OEM和设备部门的高库存水平将如何影响未来的收入和利润率？",
+      "update": "在下季度财报电话会议上监控库存水平和OEM合作伙伴的销售数据，以评估对收入和利润率的影响。",
+      "next_check": "下一次官方业绩公告或申报文件。",
+      "evidence_ids": [
+        "analysis-call-14"
+      ]
+    },
+    {
+      "id": "next-disclosure-2",
+      "status": "monitoring",
+      "question": "影响第一季度资本支出的第三方产能交付延迟的预期时间表是什么？",
+      "update": "在下季度财报电话会议上审阅CFO关于资本支出时间和第三方产能交付的评论。",
+      "next_check": "下一次官方业绩公告或申报文件。",
+      "evidence_ids": [
+        "analysis-call-6"
+      ]
+    },
+    {
+      "id": "next-disclosure-3",
+      "status": "monitoring",
+      "question": "公司如何平衡对AI基础设施的投资与维持自由现金流的需求？",
+      "update": "分析下季度财报电话会议中公司的资本支出计划和自由现金流预测，以了解投资与现金流之间的平衡。",
+      "next_check": "下一次官方业绩公告或申报文件。",
+      "evidence_ids": [
+        "analysis-call-6"
+      ]
+    }
+  ],
+  "limitations": [
+    "分析依据已列明的官方材料，资料覆盖情况与尚未核验的单季指标分别列出。",
+    "财务数值与数值指引来自已核验的财报数据，业务分析根据引用的披露材料解读。",
+    "未保留披露前市场一致预期快照。",
+    "单季分部表尚未完成口径核对，本版不列分部数据对比。"
+  ]
+}
