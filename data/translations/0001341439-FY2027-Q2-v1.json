@@ -1,0 +1,85 @@
+{
+  "report_id": "0001341439-FY2027-Q2",
+  "revision": 1,
+  "en": {
+    "summary": "Oracle reported strong second-quarter revenue growth driven by cloud services, while operating expenses rose significantly due to infrastructure costs. The company highlighted substantial capital expenditures and negative free cash flow resulting from accelerated data center investments.",
+    "findings": [
+      "Revenue came to $22.09B (YoY +37.56%). Revenue and its growth rate describe the scale of sales. Use the business disclosures below to assess mix and demand.",
+      "GAAP gross margin was unavailable. GAAP operating income came to $7.43B (YoY +57.05%). Net income attributable to stockholders came to $4.88B (YoY -20.51%). GAAP diluted EPS came to $1.58 (YoY -24.76%). Gross margin, operating profit and EPS capture different layers of the income statement. Compare reported and adjusted metrics on their stated bases.",
+      "Operating cash flow came to $6.41B (YoY +210.12%). Cash capital purchases came to $30.83B (YoY +156.17%). Calculated free cash flow came to -$24.42B. Evaluate operating cash generation alongside cash investment. Treat unavailable standalone cash measures as disclosure gaps.",
+      "Cloud infrastructure revenue grew substantially, driven by new contracts with major customers. This growth reflects increased demand for data center capacity and related services.",
+      "Operating expenses increased primarily due to higher infrastructure costs, impacting profitability. The company noted that these expenses are tied to supporting expanded cloud services.",
+      "Free cash flow was negative due to accelerated capital expenditures for data centers. The company expects this timing shift to impact cash flow in the near term."
+    ],
+    "segments": [
+      {
+        "name": "Cloud Infrastructure",
+        "text": "Cloud infrastructure revenue grew significantly, supported by new contracts with major customers. This segment benefits from increased demand for data center capacity."
+      },
+      {
+        "name": "Cloud Applications",
+        "text": "Cloud applications revenue showed moderate growth, reflecting steady demand for software services. This segment contributes to overall cloud revenue expansion."
+      }
+    ],
+    "follow_ups": [
+      {
+        "question": "How will the company manage the impact of accelerated capital expenditures on future cash flow?",
+        "update": "Monitor quarterly cash flow statements and capital expenditure disclosures to assess the timing and magnitude of these investments.",
+        "next_check": "Next official earnings disclosure or filing."
+      },
+      {
+        "question": "What is the expected timeline for returning to positive free cash flow?",
+        "update": "Review the company's guidance and investor communications for updates on the timeline for positive free cash flow.",
+        "next_check": "Next official earnings disclosure or filing."
+      },
+      {
+        "question": "How are new cloud contracts impacting revenue growth and customer retention?",
+        "update": "Analyze customer contract disclosures and revenue breakdowns to understand the contribution of new contracts to overall growth.",
+        "next_check": "Next official earnings disclosure or filing."
+      }
+    ],
+    "guidance": [],
+    "limitations": [
+      "Analysis uses the linked official materials. Source coverage and unreconciled or unavailable quarterly measures are shown separately.",
+      "Financial values and guidance come from the verified reporting packet. Business commentary interprets the cited disclosures.",
+      "No pre-release consensus snapshot was preserved."
+    ],
+    "metrics": [
+      {
+        "key": "revenue",
+        "label": "Revenue"
+      },
+      {
+        "key": "gross_margin",
+        "label": "GAAP gross margin",
+        "definition": "GAAP gross profit divided by quarterly revenue.",
+        "missing_reason": "A comparable standalone quarterly value has not been verified."
+      },
+      {
+        "key": "diluted_eps",
+        "label": "GAAP diluted EPS"
+      },
+      {
+        "key": "net_income",
+        "label": "Net income attributable to stockholders"
+      },
+      {
+        "key": "operating_income",
+        "label": "GAAP operating income"
+      },
+      {
+        "key": "operating_cash_flow",
+        "label": "Operating cash flow"
+      },
+      {
+        "key": "cash_capex",
+        "label": "Cash capital purchases"
+      },
+      {
+        "key": "free_cash_flow",
+        "label": "Calculated free cash flow",
+        "definition": "Standalone quarterly operating cash flow less cash capital purchases."
+      }
+    ]
+  }
+}
