@@ -1,0 +1,84 @@
+{
+  "report_id": "0000909832-FY2027-Q1",
+  "revision": 1,
+  "en": {
+    "summary": "Costco reported first-quarter fiscal 2027 results with net sales growth and higher diluted earnings per share. The company maintained its low-margin, high-volume membership warehouse model while managing inventory and cash flow.",
+    "findings": [
+      "Revenue came to $75.77B (YoY +12.57%). Revenue and its growth rate describe the scale of sales. Use the business disclosures below to assess mix and demand.",
+      "Merchandise gross margin (net sales basis) came to 11.23% (YoY -0.08 pp). GAAP operating income came to $2.92B (YoY +18.55%). Net income attributable to stockholders came to $2.51B (YoY +25.64%). GAAP diluted EPS came to $5.66 (YoY +25.78%). Gross margin, operating profit and EPS capture different layers of the income statement. Compare reported and adjusted metrics on their stated bases.",
+      "Operating cash flow came to $5.43B (YoY +15.74%). Cash capital purchases came to $2.18B (YoY +42.86%). Calculated free cash flow came to $3.25B (YoY +2.66%). Evaluate operating cash generation alongside cash investment. Treat unavailable standalone cash measures as disclosure gaps.",
+      "Membership fee revenue increased primarily due to new sign-ups and Executive upgrades. This driver supports the company's recurring revenue base independent of merchandise sales.",
+      "Gross margin percentage decreased slightly, though it improved excluding gasoline price inflation. The company balances low merchandise margins with ancillary business contributions to maintain profitability.",
+      "The company faces market risks from interest rate and foreign exchange fluctuations. These factors could impact cash flow and operating costs in international markets."
+    ],
+    "segments": [
+      {
+        "name": "Membership Warehouses",
+        "text": "Costco operates membership warehouses offering low prices on limited product selections. This model drives high sales volumes and rapid inventory turnover across global locations."
+      },
+      {
+        "name": "E-commerce Sites",
+        "text": "The company operates e-commerce sites alongside its physical warehouses. These digital channels complement the in-store experience and extend product availability to members."
+      }
+    ],
+    "follow_ups": [
+      {
+        "question": "How does the company plan to sustain membership fee growth amid competitive pressures?",
+        "update": "Review future membership retention rates and Executive upgrade trends in subsequent filings.",
+        "next_check": "Next official earnings disclosure or filing."
+      },
+      {
+        "question": "What measures are in place to mitigate foreign exchange risks in international operations?",
+        "update": "Examine hedging strategies and currency exposure disclosures in the next quarterly report.",
+        "next_check": "Next official earnings disclosure or filing."
+      },
+      {
+        "question": "How will the company manage inventory levels to maintain rapid turnover?",
+        "update": "Monitor inventory turnover ratios and days sales of inventory in upcoming financial statements.",
+        "next_check": "Next official earnings disclosure or filing."
+      }
+    ],
+    "guidance": [],
+    "limitations": [
+      "Analysis uses the linked official materials. Source coverage and unreconciled or unavailable quarterly measures are shown separately.",
+      "Financial values and guidance come from the verified reporting packet. Business commentary interprets the cited disclosures.",
+      "No pre-release consensus snapshot was preserved."
+    ],
+    "metrics": [
+      {
+        "key": "revenue",
+        "label": "Revenue"
+      },
+      {
+        "key": "gross_margin",
+        "label": "Merchandise gross margin (net sales basis)",
+        "definition": "Net sales less merchandise costs divided by net sales, excluding membership fees from the denominator."
+      },
+      {
+        "key": "diluted_eps",
+        "label": "GAAP diluted EPS"
+      },
+      {
+        "key": "net_income",
+        "label": "Net income attributable to stockholders"
+      },
+      {
+        "key": "operating_income",
+        "label": "GAAP operating income"
+      },
+      {
+        "key": "operating_cash_flow",
+        "label": "Operating cash flow"
+      },
+      {
+        "key": "cash_capex",
+        "label": "Cash capital purchases"
+      },
+      {
+        "key": "free_cash_flow",
+        "label": "Calculated free cash flow",
+        "definition": "Standalone quarterly operating cash flow less cash capital purchases."
+      }
+    ]
+  }
+}

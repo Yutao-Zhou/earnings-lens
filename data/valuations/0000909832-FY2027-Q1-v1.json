@@ -1,0 +1,72 @@
+{
+  "report_id": "0000909832-FY2027-Q1",
+  "revision": 1,
+  "method": "forward_pe",
+  "as_of": "2026-12-16",
+  "currency": "USD",
+  "revenue_anchor": {
+    "amount": 311614000000,
+    "kind": "ttm",
+    "description": {
+      "en": "Trailing 12-month revenue (USD billions) combines the last full year (303.154) with this year's reported year-to-date revenue (75.767) less the matching prior-year period (67.307).",
+      "zh": "最近十二个月营收以十亿 USD 计：上个完整财年 303.154，加本财年累计 75.767，减去上年同期累计 67.307。"
+    }
+  },
+  "shares": {
+    "count": 444176000,
+    "basis": "quarter_diluted",
+    "description": {
+      "en": "The model holds the latest reported standalone quarter’s diluted weighted-average share count constant.",
+      "zh": "模型固定采用本季已披露的加权平均摊薄股数。"
+    }
+  },
+  "capital": null,
+  "source_ids": [
+    "filing"
+  ],
+  "additional_sources": [
+    {
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000909832.json",
+      "label": {
+        "en": "SEC company facts · financial and share disclosures",
+        "zh": "SEC 公司财务数据：财务和股数披露"
+      }
+    }
+  ],
+  "method_note": {
+    "en": "Growth, normalized net margin and forward P/E are research assumptions. Multiples reflect the expected persistence of earnings and company-specific risk. The denominator is held constant across scenarios. Scenario assumptions last reviewed 2026-11-20.",
+    "zh": "增长、常态净利率和远期市盈率均为研究假设。倍数反映对盈利持续性和公司特有风险的判断。三个情景使用相同股数。 情景假设上次复核日期为 2026-11-20。"
+  },
+  "scenarios": [
+    {
+      "case": "bear",
+      "revenue_growth": 0.05,
+      "net_margin": 0.026,
+      "multiple": 31,
+      "rationale": {
+        "en": "Comparable volumes and membership growth soften while labor costs rise.",
+        "zh": "可比销量和会员增长回落，同时人工成本上升。"
+      }
+    },
+    {
+      "case": "base",
+      "revenue_growth": 0.09,
+      "net_margin": 0.03,
+      "multiple": 39,
+      "rationale": {
+        "en": "Renewals and warehouse openings support consistent unit economics.",
+        "zh": "续费和新仓开设支撑稳定的单店盈利。"
+      }
+    },
+    {
+      "case": "bull",
+      "revenue_growth": 0.13,
+      "net_margin": 0.034,
+      "multiple": 47,
+      "rationale": {
+        "en": "Higher warehouse productivity and membership economics improve earnings.",
+        "zh": "仓店效率和会员经济性改善，推动盈利。"
+      }
+    }
+  ]
+}
