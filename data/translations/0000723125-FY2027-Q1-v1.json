@@ -1,0 +1,84 @@
+{
+  "report_id": "0000723125-FY2027-Q1",
+  "revision": 1,
+  "en": {
+    "summary": "Micron reported record revenue and earnings for the first quarter of fiscal 2027, significantly exceeding prior-year levels. The company also announced substantial capital investments in American manufacturing and a major expansion of its stock repurchase program.",
+    "findings": [
+      "Revenue came to $63.61B (YoY +366.27%). Revenue and its growth rate describe the scale of sales. Use the business disclosures below to assess mix and demand.",
+      "GAAP gross margin came to 86.72% (YoY +30.68 pp). GAAP operating income came to $52.76B (YoY +759.89%). Net income attributable to stockholders came to $47.21B (YoY +800.97%). GAAP diluted EPS came to $41.19 (YoY +795.43%). Gross margin, operating profit and EPS capture different layers of the income statement. Compare reported and adjusted metrics on their stated bases.",
+      "Operating cash flow came to $48.25B (YoY +473.63%). Cash capital purchases came to $13.21B (YoY +145.13%). Calculated free cash flow came to $35.04B (YoY +1059.43%). Evaluate operating cash generation alongside cash investment. Treat unavailable standalone cash measures as disclosure gaps.",
+      "The company achieved record revenue and earnings in the standalone quarter, with operating cash flow significantly higher than the prior year. This performance reflects strong demand for its semiconductor memory and storage solutions.",
+      "Micron is investing heavily in American manufacturing expansion, including a new advanced packaging facility. This capital expenditure is funded by strong free cash flow, balancing growth investment with shareholder returns.",
+      "The company notes that forward-looking statements are subject to risks and uncertainties that could cause actual results to differ materially. Investors should refer to SEC filings for important factors affecting performance."
+    ],
+    "segments": [
+      {
+        "name": "Core Data Center Business Unit",
+        "text": "This business unit is a key driver of Micron's performance, focusing on high-performance DRAM and NAND solutions. It supports AI and compute-intensive applications from cloud to edge."
+      },
+      {
+        "name": "Advanced Packaging and Manufacturing",
+        "text": "Micron is expanding its manufacturing capabilities in Idaho, Virginia, and New York. This includes a new advanced packaging facility in Marcy, driving economic activity and job creation."
+      }
+    ],
+    "follow_ups": [
+      {
+        "question": "How will the new advanced packaging facility in Marcy impact production capacity and costs in the coming quarters?",
+        "update": "Check the company's next earnings call for updates on facility ramp-up and cost efficiency.",
+        "next_check": "Next official earnings disclosure or filing."
+      },
+      {
+        "question": "What is the expected timeline for the full deployment of the expanded stock repurchase program?",
+        "update": "Review the company's investor relations page for announcements on repurchase activity.",
+        "next_check": "Next official earnings disclosure or filing."
+      },
+      {
+        "question": "How does the company plan to manage the balance between capital expenditures and dividend payments?",
+        "update": "Analyze the company's cash flow statements and capital allocation strategy in future filings.",
+        "next_check": "Next official earnings disclosure or filing."
+      }
+    ],
+    "guidance": [],
+    "limitations": [
+      "Analysis uses the linked official materials. Source coverage and unreconciled or unavailable quarterly measures are shown separately.",
+      "Financial values and guidance come from the verified reporting packet. Business commentary interprets the cited disclosures.",
+      "No pre-release consensus snapshot was preserved."
+    ],
+    "metrics": [
+      {
+        "key": "revenue",
+        "label": "Revenue"
+      },
+      {
+        "key": "gross_margin",
+        "label": "GAAP gross margin",
+        "definition": "GAAP gross profit divided by quarterly revenue."
+      },
+      {
+        "key": "diluted_eps",
+        "label": "GAAP diluted EPS"
+      },
+      {
+        "key": "net_income",
+        "label": "Net income attributable to stockholders"
+      },
+      {
+        "key": "operating_income",
+        "label": "GAAP operating income"
+      },
+      {
+        "key": "operating_cash_flow",
+        "label": "Operating cash flow"
+      },
+      {
+        "key": "cash_capex",
+        "label": "Cash capital purchases"
+      },
+      {
+        "key": "free_cash_flow",
+        "label": "Calculated free cash flow",
+        "definition": "Standalone quarterly operating cash flow less cash capital purchases."
+      }
+    ]
+  }
+}
