@@ -1,0 +1,84 @@
+{
+  "report_id": "0000723125-FY2027-Q1",
+  "revision": 2,
+  "en": {
+    "summary": "Micron reported record revenue and earnings for fiscal Q1 2027, driven by strong AI-related demand. The company also disclosed significant capital investments and customer deposits.",
+    "findings": [
+      "Revenue came to $63.61B (YoY +366.27%). Revenue and its growth rate describe the scale of sales. Use the business disclosures below to assess mix and demand.",
+      "GAAP gross margin came to 86.72% (YoY +30.68 pp). GAAP operating income came to $52.76B (YoY +759.89%). Net income attributable to stockholders came to $47.21B (YoY +800.97%). GAAP diluted EPS came to $41.19 (YoY +795.43%). Gross margin, operating profit and EPS capture different layers of the income statement. Compare reported and adjusted metrics on their stated bases.",
+      "Operating cash flow came to $48.25B (YoY +473.63%). Cash capital purchases came to $13.21B (YoY +145.13%). Calculated free cash flow came to $35.04B (YoY +1059.43%). Evaluate operating cash generation alongside cash investment. Treat unavailable standalone cash measures as disclosure gaps.",
+      "AI-driven demand for memory and storage outpaced industry supply, leading to improved pricing and margins. This demand growth was a key operating driver for the quarter.",
+      "Micron invested heavily in capital expenditures, which impacted free cash flow. This reflects a tradeoff between profitability and long-term capacity expansion.",
+      "The company faces risks related to customer concentration and supply allocation decisions. These factors could impact future revenue and profitability."
+    ],
+    "segments": [
+      {
+        "name": "Core Data Center Business Unit",
+        "text": "The Core Data Center Business Unit benefits from AI-driven demand. This segment is a key driver of the company's overall performance."
+      },
+      {
+        "name": "Consumer and Mobile Business Unit",
+        "text": "The Consumer and Mobile Business Unit also contributes to revenue. This segment supports the company's diversified product portfolio."
+      }
+    ],
+    "follow_ups": [
+      {
+        "question": "How does the company plan to manage customer concentration risk?",
+        "update": "Review the company's customer diversification strategy and any new customer agreements.",
+        "next_check": "Next official earnings disclosure or filing."
+      },
+      {
+        "question": "What is the expected impact of capital expenditures on future free cash flow?",
+        "update": "Analyze the company's capital expenditure plans and their expected return on investment.",
+        "next_check": "Next official earnings disclosure or filing."
+      },
+      {
+        "question": "How does the company ensure supply allocation decisions are fair and transparent?",
+        "update": "Examine the company's supply chain management practices and any customer feedback.",
+        "next_check": "Next official earnings disclosure or filing."
+      }
+    ],
+    "guidance": [],
+    "limitations": [
+      "Analysis uses the linked official materials. Source coverage and unreconciled or unavailable quarterly measures are shown separately.",
+      "Financial values and guidance come from the verified reporting packet. Business commentary interprets the cited disclosures.",
+      "No pre-release consensus snapshot was preserved."
+    ],
+    "metrics": [
+      {
+        "key": "revenue",
+        "label": "Revenue"
+      },
+      {
+        "key": "gross_margin",
+        "label": "GAAP gross margin",
+        "definition": "GAAP gross profit divided by quarterly revenue."
+      },
+      {
+        "key": "diluted_eps",
+        "label": "GAAP diluted EPS"
+      },
+      {
+        "key": "net_income",
+        "label": "Net income attributable to stockholders"
+      },
+      {
+        "key": "operating_income",
+        "label": "GAAP operating income"
+      },
+      {
+        "key": "operating_cash_flow",
+        "label": "Operating cash flow"
+      },
+      {
+        "key": "cash_capex",
+        "label": "Cash capital purchases"
+      },
+      {
+        "key": "free_cash_flow",
+        "label": "Calculated free cash flow",
+        "definition": "Standalone quarterly operating cash flow less cash capital purchases."
+      }
+    ]
+  }
+}

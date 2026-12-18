@@ -1,0 +1,493 @@
+{
+  "schema_version": "1.0",
+  "data_kind": "production",
+  "report_id": "0000723125-FY2027-Q1",
+  "revision": 2,
+  "revision_reason": "material_update",
+  "supersedes_revision": 1,
+  "validation_status": "passed",
+  "company": {
+    "id": "0000723125",
+    "cik": "0000723125",
+    "ticker": "MU",
+    "name": "Micron"
+  },
+  "period": {
+    "fiscal_year": 2027,
+    "fiscal_period": "Q1",
+    "start": "2026-09-04",
+    "end": "2026-12-03"
+  },
+  "published_at": "2026-12-17T00:00:00-05:00",
+  "published_at_precision": "date",
+  "as_of": "2026-12-18T11:30:42.785Z",
+  "analyzed_at": "2026-12-18T11:30:42.785Z",
+  "coverage": {
+    "earnings_release": "available",
+    "regulatory_filing": "available",
+    "transcript": "pending",
+    "supplemental_financials": "available"
+  },
+  "sources": [
+    {
+      "id": "filing",
+      "title": "Micron 10-Q — period ended 2026-12-03",
+      "type": "regulatory_filing",
+      "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000044/mu-20261203.htm",
+      "published_at": "2026-12-18T00:00:00-05:00",
+      "published_at_precision": "date",
+      "fetched_at": "2026-12-18T11:30:04.064Z"
+    },
+    {
+      "id": "facts",
+      "title": "Micron SEC XBRL financial facts",
+      "type": "supplemental_financials",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000723125.json",
+      "published_at": "2026-12-18T00:00:00-05:00",
+      "published_at_precision": "date",
+      "fetched_at": "2026-12-18T11:30:05.353Z"
+    },
+    {
+      "id": "release",
+      "title": "Micron quarterly earnings release",
+      "type": "earnings_release",
+      "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000042/a2027q1ex991-pressrelease.htm",
+      "published_at": "2026-12-17T00:00:00-05:00",
+      "published_at_precision": "date",
+      "fetched_at": "2026-12-18T11:30:05.603Z"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "metric-revenue",
+      "source_id": "filing",
+      "locator": "Consolidated financial tables; revenue; 2026-09-04 to 2026-12-03; comparison 2025-08-29 to 2025-11-27",
+      "quote": "63,613"
+    },
+    {
+      "id": "metric-gross_margin",
+      "source_id": "facts",
+      "locator": "Consolidated financial tables; gross_margin; 2026-09-04 to 2026-12-03; comparison 2025-08-29 to 2025-11-27",
+      "quote": "86.7197"
+    },
+    {
+      "id": "metric-diluted_eps",
+      "source_id": "filing",
+      "locator": "Consolidated financial tables; diluted_eps; 2026-09-04 to 2026-12-03; comparison 2025-08-29 to 2025-11-27",
+      "quote": "41.19"
+    },
+    {
+      "id": "metric-net_income",
+      "source_id": "filing",
+      "locator": "Consolidated financial tables; net_income; 2026-09-04 to 2026-12-03; comparison 2025-08-29 to 2025-11-27",
+      "quote": "47,211"
+    },
+    {
+      "id": "metric-operating_income",
+      "source_id": "filing",
+      "locator": "Consolidated financial tables; operating_income; 2026-09-04 to 2026-12-03; comparison 2025-08-29 to 2025-11-27",
+      "quote": "52,763"
+    },
+    {
+      "id": "metric-operating_cash_flow",
+      "source_id": "filing",
+      "locator": "Consolidated financial tables; operating_cash_flow; 2026-09-04 to 2026-12-03; comparison 2025-08-29 to 2025-11-27",
+      "quote": "48,248"
+    },
+    {
+      "id": "metric-cash_capex",
+      "source_id": "filing",
+      "locator": "Consolidated financial tables; cash_capex; 2026-09-04 to 2026-12-03; comparison 2025-08-29 to 2025-11-27",
+      "quote": "13,210"
+    },
+    {
+      "id": "metric-free_cash_flow",
+      "source_id": "facts",
+      "locator": "Consolidated financial tables; free_cash_flow; 2026-09-04 to 2026-12-03; comparison 2025-08-29 to 2025-11-27",
+      "quote": "35,038"
+    },
+    {
+      "id": "analysis-release-2",
+      "source_id": "release",
+      "locator": "Issuer disclosure. Search the official document for this excerpt.",
+      "quote": "“Micron delivered record revenue and EPS in fiscal Q1, both exceeding the high end of our guidance ranges,"
+    },
+    {
+      "id": "analysis-filing-23",
+      "source_id": "filing",
+      "locator": "Issuer disclosure. Search the official document for this excerpt.",
+      "quote": "AI-driven memory and storage demand growth is outpacing industry supply. In the first quarter of 2027, we continued"
+    },
+    {
+      "id": "analysis-release-5",
+      "source_id": "release",
+      "locator": "Issuer disclosure. Search the official document for this excerpt.",
+      "quote": "For the first quarter of 2027, investments in capital expenditures, net(2) were $11.73 billion and adjusted free cash"
+    },
+    {
+      "id": "analysis-filing-22",
+      "source_id": "filing",
+      "locator": "Issuer disclosure. Search the official document for this excerpt.",
+      "quote": "No customer accounted for 10% or more of total revenue for the first three months of 2027. Revenue"
+    },
+    {
+      "id": "analysis-release-10",
+      "source_id": "release",
+      "locator": "Issuer disclosure. Search the official document for this excerpt.",
+      "quote": "Core Data Center Business Unit | | |"
+    }
+  ],
+  "metrics": [
+    {
+      "key": "revenue",
+      "label": "营业收入",
+      "value": 63613000000,
+      "unit": "currency",
+      "currency": "USD",
+      "basis": "GAAP",
+      "period_type": "duration",
+      "period_start": "2026-09-04",
+      "period_end": "2026-12-03",
+      "missing_reason": null,
+      "definition": null,
+      "evidence_ids": [
+        "metric-revenue"
+      ],
+      "comparisons": [
+        {
+          "type": "yoy",
+          "baseline_value": 13643000000,
+          "baseline_start": "2025-08-29",
+          "baseline_end": "2025-11-27",
+          "baseline_evidence_ids": [
+            "metric-revenue"
+          ],
+          "change_pct": 366.2684160375284,
+          "change_pp": null,
+          "unavailable_reason": null
+        }
+      ]
+    },
+    {
+      "key": "gross_margin",
+      "label": "GAAP 毛利率",
+      "value": 86.71969565969219,
+      "unit": "percent",
+      "currency": null,
+      "basis": "derived",
+      "period_type": "duration",
+      "period_start": "2026-09-04",
+      "period_end": "2026-12-03",
+      "missing_reason": null,
+      "definition": "GAAP 毛利金额除以同季收入。",
+      "evidence_ids": [
+        "metric-gross_margin"
+      ],
+      "comparisons": [
+        {
+          "type": "yoy",
+          "baseline_value": 56.043392215788316,
+          "baseline_start": "2025-08-29",
+          "baseline_end": "2025-11-27",
+          "baseline_evidence_ids": [
+            "metric-gross_margin"
+          ],
+          "change_pct": null,
+          "change_pp": 30.676303443903876,
+          "unavailable_reason": null
+        }
+      ]
+    },
+    {
+      "key": "diluted_eps",
+      "label": "GAAP 摊薄每股收益",
+      "value": 41.19,
+      "unit": "currency_per_share",
+      "currency": "USD",
+      "basis": "GAAP",
+      "period_type": "duration",
+      "period_start": "2026-09-04",
+      "period_end": "2026-12-03",
+      "missing_reason": null,
+      "definition": null,
+      "evidence_ids": [
+        "metric-diluted_eps"
+      ],
+      "comparisons": [
+        {
+          "type": "yoy",
+          "baseline_value": 4.6,
+          "baseline_start": "2025-08-29",
+          "baseline_end": "2025-11-27",
+          "baseline_evidence_ids": [
+            "metric-diluted_eps"
+          ],
+          "change_pct": 795.4347826086957,
+          "change_pp": null,
+          "unavailable_reason": null
+        }
+      ]
+    },
+    {
+      "key": "net_income",
+      "label": "归属股东净利润",
+      "value": 47211000000,
+      "unit": "currency",
+      "currency": "USD",
+      "basis": "GAAP",
+      "period_type": "duration",
+      "period_start": "2026-09-04",
+      "period_end": "2026-12-03",
+      "missing_reason": null,
+      "definition": null,
+      "evidence_ids": [
+        "metric-net_income"
+      ],
+      "comparisons": [
+        {
+          "type": "yoy",
+          "baseline_value": 5240000000,
+          "baseline_start": "2025-08-29",
+          "baseline_end": "2025-11-27",
+          "baseline_evidence_ids": [
+            "metric-net_income"
+          ],
+          "change_pct": 800.9732824427481,
+          "change_pp": null,
+          "unavailable_reason": null
+        }
+      ]
+    },
+    {
+      "key": "operating_income",
+      "label": "GAAP 营业利润",
+      "value": 52763000000,
+      "unit": "currency",
+      "currency": "USD",
+      "basis": "GAAP",
+      "period_type": "duration",
+      "period_start": "2026-09-04",
+      "period_end": "2026-12-03",
+      "missing_reason": null,
+      "definition": null,
+      "evidence_ids": [
+        "metric-operating_income"
+      ],
+      "comparisons": [
+        {
+          "type": "yoy",
+          "baseline_value": 6136000000,
+          "baseline_start": "2025-08-29",
+          "baseline_end": "2025-11-27",
+          "baseline_evidence_ids": [
+            "metric-operating_income"
+          ],
+          "change_pct": 759.8924380704041,
+          "change_pp": null,
+          "unavailable_reason": null
+        }
+      ]
+    },
+    {
+      "key": "operating_cash_flow",
+      "label": "经营活动现金流",
+      "value": 48248000000,
+      "unit": "currency",
+      "currency": "USD",
+      "basis": "GAAP",
+      "period_type": "duration",
+      "period_start": "2026-09-04",
+      "period_end": "2026-12-03",
+      "missing_reason": null,
+      "definition": null,
+      "evidence_ids": [
+        "metric-operating_cash_flow"
+      ],
+      "comparisons": [
+        {
+          "type": "yoy",
+          "baseline_value": 8411000000,
+          "baseline_start": "2025-08-29",
+          "baseline_end": "2025-11-27",
+          "baseline_evidence_ids": [
+            "metric-operating_cash_flow"
+          ],
+          "change_pct": 473.62977053858043,
+          "change_pp": null,
+          "unavailable_reason": null
+        }
+      ]
+    },
+    {
+      "key": "cash_capex",
+      "label": "现金资本购置",
+      "value": 13210000000,
+      "unit": "currency",
+      "currency": "USD",
+      "basis": "GAAP",
+      "period_type": "duration",
+      "period_start": "2026-09-04",
+      "period_end": "2026-12-03",
+      "missing_reason": null,
+      "definition": null,
+      "evidence_ids": [
+        "metric-cash_capex"
+      ],
+      "comparisons": [
+        {
+          "type": "yoy",
+          "baseline_value": 5389000000,
+          "baseline_start": "2025-08-29",
+          "baseline_end": "2025-11-27",
+          "baseline_evidence_ids": [
+            "metric-cash_capex"
+          ],
+          "change_pct": 145.12896641306364,
+          "change_pp": null,
+          "unavailable_reason": null
+        }
+      ]
+    },
+    {
+      "key": "free_cash_flow",
+      "label": "自由现金流（计算值）",
+      "value": 35038000000,
+      "unit": "currency",
+      "currency": "USD",
+      "basis": "derived",
+      "period_type": "duration",
+      "period_start": "2026-09-04",
+      "period_end": "2026-12-03",
+      "missing_reason": null,
+      "definition": "单季经营现金流减现金资本购置。",
+      "evidence_ids": [
+        "metric-free_cash_flow"
+      ],
+      "comparisons": [
+        {
+          "type": "yoy",
+          "baseline_value": 3022000000,
+          "baseline_start": "2025-08-29",
+          "baseline_end": "2025-11-27",
+          "baseline_evidence_ids": [
+            "metric-free_cash_flow"
+          ],
+          "change_pct": 1059.4308405029783,
+          "change_pp": null,
+          "unavailable_reason": null
+        }
+      ]
+    }
+  ],
+  "guidance": [],
+  "segments": [
+    {
+      "name": "核心数据中心业务部门",
+      "text": "核心数据中心业务部门受益于AI驱动的需求。该部门是公司整体表现的关键驱动因素。",
+      "evidence_ids": [
+        "analysis-release-10"
+      ]
+    },
+    {
+      "name": "消费和移动业务部门",
+      "text": "消费和移动业务部门也为收入做出贡献。该部门支持公司多样化的产品组合。",
+      "evidence_ids": [
+        "analysis-filing-22"
+      ]
+    }
+  ],
+  "follow_ups": [
+    {
+      "id": "next-disclosure-1",
+      "status": "monitoring",
+      "question": "公司计划如何管理客户集中度风险？",
+      "update": "审查公司的客户多元化战略和任何新的客户协议。",
+      "next_check": "下一次官方业绩公告或申报文件。",
+      "evidence_ids": [
+        "analysis-filing-22"
+      ]
+    },
+    {
+      "id": "next-disclosure-2",
+      "status": "monitoring",
+      "question": "资本支出对未来自由现金流的预期影响是什么？",
+      "update": "分析公司的资本支出计划及其预期投资回报。",
+      "next_check": "下一次官方业绩公告或申报文件。",
+      "evidence_ids": [
+        "analysis-release-5"
+      ]
+    },
+    {
+      "id": "next-disclosure-3",
+      "status": "monitoring",
+      "question": "公司如何确保供应分配决策的公平和透明？",
+      "update": "检查公司的供应链管理实践和任何客户反馈。",
+      "next_check": "下一次官方业绩公告或申报文件。",
+      "evidence_ids": [
+        "analysis-filing-23"
+      ]
+    }
+  ],
+  "limitations": [
+    "分析依据已列明的官方材料，资料覆盖情况与尚未核验的单季指标分别列出。",
+    "财务数值与数值指引来自已核验的财报数据，业务分析根据引用的披露材料解读。",
+    "未保留披露前市场一致预期快照。"
+  ],
+  "summary": {
+    "text": "美光科技在2027财年第一季度录得创纪录的收入和盈利，主要受AI相关需求强劲驱动。公司还披露了重大资本投资和客户存款。",
+    "evidence_ids": [
+      "analysis-release-2",
+      "analysis-filing-23"
+    ]
+  },
+  "findings": [
+    {
+      "kind": "fact",
+      "text": "营业收入为 US$636.13亿 (同比 +366.27%)。收入及增速反映销售规模。结合下方业务披露，进一步判断组合和需求。",
+      "evidence_ids": [
+        "metric-revenue"
+      ]
+    },
+    {
+      "kind": "fact",
+      "text": "GAAP 毛利率为 86.72% (同比 +30.68 个百分点)。GAAP 营业利润为 US$527.63亿 (同比 +759.89%)。归属股东净利润为 US$472.11亿 (同比 +800.97%)。GAAP 摊薄每股收益为 US$41.19 (同比 +795.43%)。毛利率、营业利润和每股收益反映利润表的不同层次。比较报告值与调整值时应保留各自口径。",
+      "evidence_ids": [
+        "metric-gross_margin",
+        "metric-operating_income",
+        "metric-net_income",
+        "metric-diluted_eps"
+      ]
+    },
+    {
+      "kind": "fact",
+      "text": "经营活动现金流为 US$482.48亿 (同比 +473.63%)。现金资本购置为 US$132.1亿 (同比 +145.13%)。自由现金流（计算值）为 US$350.38亿 (同比 +1059.43%)。将经营现金创造与现金投资结合评价。无法核验的单季现金指标保留为披露缺口。",
+      "evidence_ids": [
+        "metric-operating_cash_flow",
+        "metric-cash_capex",
+        "metric-free_cash_flow"
+      ]
+    },
+    {
+      "kind": "inference",
+      "text": "AI驱动的存储和内存需求超过了行业供应，导致价格和利润率改善。这种需求增长是本季度的关键运营驱动因素。",
+      "evidence_ids": [
+        "analysis-filing-23"
+      ]
+    },
+    {
+      "kind": "inference",
+      "text": "美光在资本支出上投入巨大，影响了自由现金流。这反映了盈利能力与长期产能扩张之间的权衡。",
+      "evidence_ids": [
+        "analysis-release-5"
+      ]
+    },
+    {
+      "kind": "risk",
+      "text": "公司面临客户集中度和供应分配决策相关的风险。这些因素可能影响未来的收入和盈利能力。",
+      "evidence_ids": [
+        "analysis-filing-22",
+        "analysis-filing-23"
+      ]
+    }
+  ]
+}
